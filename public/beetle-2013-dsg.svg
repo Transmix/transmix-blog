@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset=".55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0c1a2e"/>
+    </linearGradient>
+    <radialGradient id="brillo" cx=".3" cy=".45" r=".55">
+      <stop offset="0" stop-color="#33ccff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#33ccff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="k1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="k2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#fondo)"/>
+  <rect width="1200" height="800" fill="url(#rejilla)"/>
+  <rect width="1200" height="800" fill="url(#brillo)"/>
+
+  <!-- Encabezado -->
+  <text x="70" y="110" font-family="Segoe UI, system-ui, sans-serif" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-1">Beetle 2013</text>
+  <text x="70" y="160" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="600" fill="#33ccff">Transmisión DSG 02E · Doble embrague</text>
+
+  <!-- Piso -->
+  <ellipse cx="420" cy="592" rx="330" ry="16" fill="#000" opacity=".45"/>
+  <line x1="60" y1="590" x2="790" y2="590" stroke="#33ccff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Carro (silueta redondeada, vista lateral) -->
+  <g>
+    <!-- Salpicaderas -->
+    <path d="M150 520 C150 440 200 405 265 405 C330 405 372 450 378 520 Z" fill="url(#carro)"/>
+    <path d="M500 520 C506 448 552 405 615 405 C690 405 728 450 728 520 Z" fill="url(#carro)"/>
+    <!-- Carrocería -->
+    <path d="M120 535 C112 470 150 430 205 418 C250 330 320 270 420 266 C520 262 585 318 628 400 C690 410 735 440 742 490 L746 535 Z" fill="url(#carro)"/>
+    <!-- Reflejo -->
+    <path d="M215 410 C262 330 330 292 420 290 C470 289 505 300 530 318" fill="none" stroke="#e0f2fe" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+    <!-- Ventanas -->
+    <path d="M262 402 C292 340 345 306 405 304 L405 402 Z" fill="url(#vidrio)"/>
+    <path d="M425 304 C495 304 548 342 582 402 L425 402 Z" fill="url(#vidrio)"/>
+    <!-- Puerta y manija -->
+    <path d="M415 300 L415 520" stroke="#1e3a8a" stroke-width="4" opacity=".6"/>
+    <path d="M590 410 C595 450 592 490 585 520" stroke="#1e3a8a" stroke-width="4" fill="none" opacity=".6"/>
+    <rect x="440" y="425" width="46" height="10" rx="5" fill="#1e3a8a" opacity=".7"/>
+    <!-- Faro y calavera -->
+    <ellipse cx="712" cy="452" rx="18" ry="24" fill="#fef9c3"/>
+    <ellipse cx="712" cy="452" rx="10" ry="14" fill="#fde047"/>
+    <rect x="124" y="440" width="18" height="34" rx="8" fill="#ef4444"/>
+    <!-- Defensas -->
+    <rect x="104" y="522" width="70" height="16" rx="8" fill="#cbd5e1"/>
+    <rect x="700" y="522" width="64" height="16" rx="8" fill="#cbd5e1"/>
+  </g>
+
+  <!-- Ruedas -->
+  <g>
+    <circle cx="265" cy="535" r="62" fill="#0b1020"/>
+    <circle cx="265" cy="535" r="50" fill="#1f2937" stroke="#374151" stroke-width="6"/>
+    <circle cx="265" cy="535" r="30" fill="#e5e7eb"/>
+    <circle cx="265" cy="535" r="10" fill="#6b7280"/>
+    <circle cx="615" cy="535" r="62" fill="#0b1020"/>
+    <circle cx="615" cy="535" r="50" fill="#1f2937" stroke="#374151" stroke-width="6"/>
+    <circle cx="615" cy="535" r="30" fill="#e5e7eb"/>
+    <circle cx="615" cy="535" r="10" fill="#6b7280"/>
+  </g>
+
+  <!-- Línea que conecta el carro con la transmisión -->
+  <path d="M560 470 C700 470 760 380 850 380" fill="none" stroke="#33ccff" stroke-width="3" stroke-dasharray="8 8" opacity=".7"/>
+  <circle cx="560" cy="470" r="7" fill="#33ccff"/>
+
+  <!-- Doble embrague K1 / K2 -->
+  <g transform="translate(960 380)">
+    <circle r="150" fill="#0b1020" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+    <circle r="132" fill="none" stroke="url(#k1)" stroke-width="26"/>
+    <circle r="132" fill="none" stroke="#1e1b4b" stroke-width="26" stroke-dasharray="4 20" opacity=".7"/>
+    <circle r="88" fill="none" stroke="url(#k2)" stroke-width="22"/>
+    <circle r="88" fill="none" stroke="#082f49" stroke-width="22" stroke-dasharray="4 16" opacity=".7"/>
+    <circle r="50" fill="#111827" stroke="#475569" stroke-width="4"/>
+    <circle r="22" fill="#33ccff"/>
+    <text x="0" y="-160" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="700" fill="#c4b5fd">K1 · K2</text>
+    <!-- Etiquetas de embrague -->
+    <g font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700">
+      <rect x="112" y="-108" width="70" height="30" rx="8" fill="#7c3aed"/>
+      <text x="147" y="-87" text-anchor="middle" fill="#fff">K1</text>
+      <rect x="70" y="40" width="70" height="30" rx="8" fill="#0ea5e9"/>
+      <text x="105" y="61" text-anchor="middle" fill="#fff">K2</text>
+    </g>
+  </g>
+
+  <!-- Síntomas -->
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
+    <rect x="70" y="200" width="248" height="44" rx="22" fill="#ef4444" fill-opacity=".15" stroke="#ef4444" stroke-opacity=".6"/>
+    <text x="194" y="229" text-anchor="middle" fill="#fca5a5">Pierde tracción</text>
+    <rect x="332" y="200" width="138" height="44" rx="22" fill="#f59e0b" fill-opacity=".15" stroke="#f59e0b" stroke-opacity=".6"/>
+    <text x="401" y="229" text-anchor="middle" fill="#fcd34d">Patina</text>
+    <rect x="484" y="200" width="250" height="44" rx="22" fill="#f59e0b" fill-opacity=".15" stroke="#f59e0b" stroke-opacity=".6"/>
+    <text x="609" y="229" text-anchor="middle" fill="#fcd34d">Golpea en Drive</text>
+  </g>
+
+  <!-- Códigos de falla -->
+  <g font-family="Consolas, ui-monospace, monospace" font-size="24" font-weight="700">
+    <rect x="70" y="660" width="1060" height="90" rx="18" fill="#000" fill-opacity=".35" stroke="#ffffff" stroke-opacity=".1"/>
+    <text x="100" y="700" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600" fill="#9ca3af" letter-spacing="2">CÓDIGOS DE FALLA</text>
+
+    <rect x="100" y="710" width="110" height="30" rx="8" fill="#7c3aed" fill-opacity=".25" stroke="#7c3aed"/>
+    <text x="155" y="733" text-anchor="middle" fill="#c4b5fd">00292</text>
+    <rect x="225" y="710" width="110" height="30" rx="8" fill="#7c3aed" fill-opacity=".25" stroke="#7c3aed"/>
+    <text x="280" y="733" text-anchor="middle" fill="#c4b5fd">18115</text>
+    <rect x="350" y="710" width="190" height="30" rx="8" fill="#0ea5e9" fill-opacity=".2" stroke="#0ea5e9"/>
+    <text x="445" y="733" text-anchor="middle" fill="#7dd3fc">18223 N215</text>
+    <rect x="555" y="710" width="190" height="30" rx="8" fill="#0ea5e9" fill-opacity=".2" stroke="#0ea5e9"/>
+    <text x="650" y="733" text-anchor="middle" fill="#7dd3fc">18228 N216</text>
+
+    <text x="1100" y="733" text-anchor="end" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff">Transmix<tspan fill="#33ccff">.</tspan></text>
+  </g>
+</svg>

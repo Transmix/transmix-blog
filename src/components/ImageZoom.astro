@@ -1,0 +1,196 @@
+---
+// Visor de imágenes: click en una imagen del contenido para verla en grande,
+// con zoom (rueda, botones, doble click o pellizco) y arrastre para recorrerla.
+interface Props {
+  selector?: string;
+}
+const { selector = '.content img' } = Astro.props;
+---
+
+<div id="iz-visor" class="iz-visor" hidden aria-modal="true" role="dialog" aria-label="Imagen ampliada">
+  <div class="iz-barra">
+    <span class="iz-titulo" id="iz-titulo"></span>
+    <div class="iz-botones">
+      <button type="button" data-iz="menos" aria-label="Alejar">−</button>
+      <span id="iz-nivel" class="iz-nivel">100%</span>
+      <button type="button" data-iz="mas" aria-label="Acercar">+</button>
+      <button type="button" data-iz="ajustar" aria-label="Ajustar a la pantalla">⤢</button>
+      <button type="button" data-iz="cerrar" aria-label="Cerrar" class="iz-cerrar">✕</button>
+    </div>
+  </div>
+  <div class="iz-lienzo" id="iz-lienzo">
+    <img id="iz-img" alt="" draggable="false" />
+  </div>
+  <p class="iz-ayuda">Rueda o pellizco para zoom · Arrastra para mover · Doble click para acercar · Esc para cerrar</p>
+</div>
+
+<script define:vars={{ selector }}>
+  const visor = document.getElementById('iz-visor');
+  const lienzo = document.getElementById('iz-lienzo');
+  const img = document.getElementById('iz-img');
+  const titulo = document.getElementById('iz-titulo');
+  const nivel = document.getElementById('iz-nivel');
+
+  const MIN = 0.5, MAX = 8;
+  let escala = 1, x = 0, y = 0;
+  const punteros = new Map();
+  let arrastre = null, pellizco = null;
+
+  const aplicar = () => {
+    img.style.transform = `translate(${x}px, ${y}px) scale(${escala})`;
+    nivel.textContent = `${Math.round(escala * 100)}%`;
+  };
+
+  // Zoom manteniendo fijo el punto (cx, cy) relativo al centro del lienzo
+  const zoomEn = (nueva, cx, cy) => {
+    nueva = Math.min(MAX, Math.max(MIN, nueva));
+    const r = lienzo.getBoundingClientRect();
+    const px = cx - r.left - r.width / 2;
+    const py = cy - r.top - r.height / 2;
+    x = px - ((px - x) * nueva) / escala;
+    y = py - ((py - y) * nueva) / escala;
+    escala = nueva;
+    aplicar();
+  };
+  const zoomCentro = (factor) => {
+    const r = lienzo.getBoundingClientRect();
+    zoomEn(escala * factor, r.left + r.width / 2, r.top + r.height / 2);
+  };
+  const ajustar = () => { escala = 1; x = 0; y = 0; aplicar(); };
+
+  const abrir = (origen) => {
+    img.src = origen.currentSrc || origen.src;
+    img.alt = origen.alt || '';
+    titulo.textContent = origen.alt || '';
+    ajustar();
+    visor.hidden = false;
+    document.body.style.overflow = 'hidden';
+  };
+  const cerrar = () => {
+    visor.hidden = true;
+    document.body.style.overflow = '';
+  };
+
+  document.querySelectorAll(selector).forEach((el) => {
+    el.classList.add('iz-ampliable');
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('title', 'Click para ampliar');
+    el.addEventListener('click', () => abrir(el));
+    el.addEventListener('keydown', (e) => { if (e.key === 'Enter') abrir(el); });
+  });
+
+  visor.addEventListener('click', (e) => {
+    const accion = e.target.closest('[data-iz]')?.dataset.iz;
+    if (accion === 'mas') zoomCentro(1.4);
+    else if (accion === 'menos') zoomCentro(1 / 1.4);
+    else if (accion === 'ajustar') ajustar();
+    else if (accion === 'cerrar') cerrar();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (visor.hidden) return;
+    if (e.key === 'Escape') cerrar();
+    if (e.key === '+' || e.key === '=') zoomCentro(1.4);
+    if (e.key === '-') zoomCentro(1 / 1.4);
+    if (e.key === '0') ajustar();
+  });
+
+  lienzo.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    zoomEn(escala * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY);
+  }, { passive: false });
+
+  lienzo.addEventListener('dblclick', (e) => {
+    if (escala > 1.5) ajustar();
+    else zoomEn(escala * 2.5, e.clientX, e.clientY);
+  });
+
+  lienzo.addEventListener('pointerdown', (e) => {
+    lienzo.setPointerCapture(e.pointerId);
+    punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (punteros.size === 1) {
+      arrastre = { px: e.clientX, py: e.clientY, x, y };
+      lienzo.classList.add('arrastrando');
+    } else if (punteros.size === 2) {
+      const [a, b] = [...punteros.values()];
+      pellizco = { d: Math.hypot(a.x - b.x, a.y - b.y), escala };
+      arrastre = null;
+    }
+  });
+
+  lienzo.addEventListener('pointermove', (e) => {
+    if (!punteros.has(e.pointerId)) return;
+    punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pellizco && punteros.size === 2) {
+      const [a, b] = [...punteros.values()];
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      zoomEn(pellizco.escala * (d / pellizco.d), (a.x + b.x) / 2, (a.y + b.y) / 2);
+    } else if (arrastre) {
+      x = arrastre.x + (e.clientX - arrastre.px);
+      y = arrastre.y + (e.clientY - arrastre.py);
+      aplicar();
+    }
+  });
+
+  const soltar = (e) => {
+    punteros.delete(e.pointerId);
+    if (punteros.size < 2) pellizco = null;
+    if (punteros.size === 0) { arrastre = null; lienzo.classList.remove('arrastrando'); }
+  };
+  lienzo.addEventListener('pointerup', soltar);
+  lienzo.addEventListener('pointercancel', soltar);
+
+  // Click en el fondo oscuro (fuera de la imagen) cierra, sin contar arrastres
+  let inicioClick = null;
+  lienzo.addEventListener('pointerdown', (e) => { inicioClick = { x: e.clientX, y: e.clientY }; });
+  lienzo.addEventListener('click', (e) => {
+    const movido = inicioClick && Math.hypot(e.clientX - inicioClick.x, e.clientY - inicioClick.y) > 5;
+    if (!movido && e.target === lienzo) cerrar();
+  });
+</script>
+
+<style is:global>
+  .iz-ampliable { cursor: zoom-in; transition: box-shadow .2s, transform .2s; border-radius: .75rem; }
+  .iz-ampliable:hover { box-shadow: 0 0 0 3px rgba(51, 204, 255, .6); }
+
+  .iz-visor {
+    position: fixed; inset: 0; z-index: 100;
+    background: rgba(10, 10, 15, .94);
+    backdrop-filter: blur(6px);
+    display: flex; flex-direction: column;
+  }
+  .iz-visor[hidden] { display: none; }
+
+  .iz-barra {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: .75rem 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .1);
+  }
+  .iz-titulo { color: #e5e7eb; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .iz-botones { display: flex; align-items: center; gap: .5rem; flex-shrink: 0; }
+  .iz-botones button {
+    width: 2.5rem; height: 2.5rem; border-radius: .6rem;
+    background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .15);
+    color: #fff; font-size: 1.25rem; line-height: 1; cursor: pointer;
+  }
+  .iz-botones button:hover { background: rgba(51, 204, 255, .25); border-color: rgba(51, 204, 255, .6); }
+  .iz-botones .iz-cerrar:hover { background: rgba(239, 68, 68, .35); border-color: rgba(239, 68, 68, .7); }
+  .iz-nivel { min-width: 3.5rem; text-align: center; color: #9ca3af; font-variant-numeric: tabular-nums; }
+
+  .iz-lienzo {
+    flex: 1; position: relative; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    cursor: grab; touch-action: none; user-select: none;
+  }
+  .iz-lienzo.arrastrando { cursor: grabbing; }
+  .iz-lienzo img {
+    max-width: 94vw; max-height: calc(100vh - 8rem);
+    width: auto; height: auto; object-fit: contain;
+    background: #fff; border-radius: .5rem;
+    transform-origin: center center;
+    will-change: transform;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
+  }
+  .iz-ayuda { text-align: center; color: #6b7280; font-size: .8rem; padding: .5rem; margin: 0; }
+  @media (max-width: 640px) { .iz-ayuda { display: none; } }
+</style>

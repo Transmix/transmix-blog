@@ -1,0 +1,2266 @@
+<svg id="svgAll" width="900" xmlns="http://www.w3.org/2000/svg" height="600" viewBox="-0.725 -18.9 16.24 19.8" xmlns:cs="http://www.savagesoftware.com/cad2svg" xml:space="preserve" xmlns:xlink="http://www.w3.org/1999/xlink" text-rendering="optimizeSpeed" image-rendering="optimizeSpeed" shape-rendering="optimizeSpeed" preserveAspectRatio="xMidYMid">
+<rect x="-0.725" y="-18.9" fill="#FFFFFF" width="16.24" height="19.8"></rect>
+<defs>
+<g id="BLK_1_12D">
+<g id="Def_Layer_1_0" style="stroke-width:.0000000000001; stroke:currentColor;fill:none">
+<g id="Lwpline_10">
+<path d="M-0.015641 0 A0.015641 0.015641 0 0 0 0.015641 0 A0.015641 0.015641 0 0 0 -0.015641 0 " style="stroke-width:0.03128100000000;"></path>
+</g>
+</g>
+</g>
+</defs>
+<g>
+<g id="Layer_1_GRAPHICS" style="color:#000000;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_1" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-9.155">24</text>
+</g>
+<g id="Lwpline_1">
+<path d="M0 0 L14.5 0 L14.5 -18 L0 -18 L0 0 " style="color:#000000;stroke:currentColor;stroke-width:0.02400000000000;"></path>
+</g>
+<g id="TEXT_2" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-8.955">18</text>
+</g>
+<g id="Lwpline_2">
+<path d="M14 -9.8 L10.4 -9.8 L10.4 -3.2 " style="color:#E5AC00;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_3">
+<path d="M0.6 -7.6 L14 -7.6 " style="color:#FF0040;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="TEXT_38" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-5.155">29</text>
+</g>
+<g id="TEXT_39" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-4.955">30</text>
+</g>
+<g id="TEXT_40" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-5.755">28</text>
+</g>
+<g id="TEXT_41" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-7.555">22</text>
+</g>
+<g id="TEXT_42" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-6.755">26</text>
+</g>
+<g id="TEXT_43" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-6.555">27</text>
+</g>
+<g id="TEXT_44" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-6.955">25</text>
+</g>
+<g id="TEXT_45" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-7.155">24</text>
+</g>
+<g id="TEXT_46" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-7.355">23</text>
+</g>
+<g id="TEXT_47" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-7.755">21</text>
+</g>
+<g id="TEXT_49" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-8.5555832">20</text>
+</g>
+<g id="TEXT_50" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-8.755">19</text>
+</g>
+<g id="Lwpline_4">
+<path d="M14 -4.6 L12.4 -4.6 L12.4 -3.2 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_5">
+<path d="M12.4 -2.4 L12.4 -1.6 L10.490279 -1.6 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_6">
+<path d="M6.226196 -1.238116 L7.18301 -1.238116 L7.18301 -1.722702 L6.226196 -1.722702 L6.226196 -1.238116 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_7">
+<path d="M7.001155 -1.712438 L7.001155 -1.446642 L6.870522 -1.446642 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_8">
+<path d="M6.531379 -1.446642 L6.401155 -1.446642 L6.401155 -1.712438 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_9">
+<path d="M6.401155 -1.556973 L7.001155 -1.556973 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="INSERT_1">
+<g transform="matrix(1 0 0 1 6.401155 -1.556973)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="Lwpline_11">
+<path d="M6.736319 -1.605361 L6.736319 -1.50859 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_1" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="6.652516 -1.605362 6.73632 -1.556975 6.652516 -1.508591 6.652516 -1.508591"></polygon>
+<g id="INSERT_2">
+<g transform="matrix(1 0 0 1 7.001155 -1.556973)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="Lwpline_12">
+<path d="M10.4 -2.4 L10.4 -1.690279 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_13">
+<path d="M10.336163 -1.663837 L10.2 -1.8 L9.8 -1.8 L9.8 -2.4 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_14">
+<path d="M9.179 -0.6 A0.021 0.021 0 0 0 9.221 -0.6 A0.021 0.021 0 0 0 9.179 -0.6 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="Lwpline_15">
+<path d="M10.379 -1.6 A0.021 0.021 0 0 0 10.421 -1.6 A0.021 0.021 0 0 0 10.379 -1.6 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="TEXT_68" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.088382" y="-2.755895">5</text>
+</g>
+<g id="TEXT_69" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.688382" y="-2.755895">3</text>
+</g>
+<g id="TEXT_72" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.288382" y="-2.755895">1</text>
+</g>
+<g id="TEXT_73" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.888382" y="-2.755895">6</text>
+</g>
+<g id="TEXT_76" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.688382" y="-2.755895">4</text>
+</g>
+<g id="TEXT_77" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.288382" y="-2.755895">2</text>
+</g>
+<g id="Lwpline_18">
+<path d="M11.579 -5.8 A0.021 0.021 0 0 0 11.621 -5.8 A0.021 0.021 0 0 0 11.579 -5.8 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="TEXT_100" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-4.955">38</text>
+</g>
+<g id="TEXT_101" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-4.555">40</text>
+</g>
+<g id="TEXT_102" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-4.755">39</text>
+</g>
+<g id="TEXT_103" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-5.555">37</text>
+</g>
+<g id="TEXT_104" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-5.955">36</text>
+</g>
+<g id="TEXT_105" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-6.555">35</text>
+</g>
+<g id="TEXT_117" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-7.9555832">29</text>
+</g>
+<g id="TEXT_118" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-6.955">33</text>
+</g>
+<g id="TEXT_119" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-6.755">34</text>
+</g>
+<g id="TEXT_120" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-7.355">31</text>
+</g>
+<g id="TEXT_121" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-7.155">32</text>
+</g>
+<g id="TEXT_122" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-7.555">30</text>
+</g>
+<g id="TEXT_123" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-8.555">27</text>
+</g>
+<g id="TEXT_124" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-8.155">28</text>
+</g>
+<g id="TEXT_125" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-8.755">26</text>
+</g>
+<g id="TEXT_126" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-8.955">25</text>
+</g>
+<g id="Lwpline_20">
+<path d="M0.6 -13 L14 -13 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_21">
+<path d="M0.6 -13.2 L14 -13.2 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_22">
+<path d="M0.6 -13.4 L14 -13.4 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_23">
+<path d="M7.125041 -17.623191 L5.87385 -17.623191 L5.87385 -16.678598 L7.125041 -16.678598 L7.125041 -17.623191 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_24">
+<path d="M5.999967 -17.488951 L6.399967 -17.488951 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="TEXT_128" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.049027" y="-17.23217">SSB</text>
+</g>
+<g id="Lwpline_25">
+<path d="M5.774959 -15.876809 L14.22615 -15.876809 L14.22615 -17.721402 L5.774959 -17.721402 L5.774959 -15.876809 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="TEXT_129" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-14.555">2</text>
+</g>
+<g id="TEXT_143" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-11.755">12</text>
+</g>
+<g id="TEXT_144" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-9.355">16</text>
+</g>
+<g id="TEXT_145" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-9.155">17</text>
+</g>
+<g id="TEXT_146" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-9.755">15</text>
+</g>
+<g id="TEXT_147" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-10.955">13</text>
+</g>
+<g id="TEXT_148" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-10.755">14</text>
+</g>
+<g id="TEXT_149" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-13.155">7</text>
+</g>
+<g id="TEXT_150" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-12.355">11</text>
+</g>
+<g id="TEXT_151" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-12.555">10</text>
+</g>
+<g id="TEXT_152" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-12.955">8</text>
+</g>
+<g id="TEXT_153" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-12.755">9</text>
+</g>
+<g id="TEXT_156" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-13.755">5</text>
+</g>
+<g id="TEXT_159" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-13.355">6</text>
+</g>
+<g id="TEXT_160" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-14.155">4</text>
+</g>
+<g id="TEXT_161" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-14.355">3</text>
+</g>
+<g id="Lwpline_26">
+<path d="M3.779 -10.4 A0.021 0.021 0 0 0 3.821 -10.4 A0.021 0.021 0 0 0 3.779 -10.4 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="TEXT_166" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.4" y="-14.755">1</text>
+</g>
+<g id="Lwpline_27">
+<path d="M5.999967 -17.488951 L5.999949 -17.167518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_28">
+<path d="M3.736443 -17 L3.736443 -17.139332 L3.565319 -17.139332 L3.565319 -17.096393 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_29">
+<path d="M3.8 -17 L3.672886 -17 L3.651921 -17.039975 L3.630415 -16.999975 L3.608835 -16.959279 L3.566439 -17.039949 L3.524425 -16.959698 L3.482337 -17.039949 L3.460831 -16.999949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_30">
+<path d="M4.562158 -17.144249 L4.598845 -17.144249 L4.598845 -17.029073 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_31">
+<path d="M4.198845 -17.029073 L4.198845 -17.144249 L4.235471 -17.144249 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_32">
+<path d="M4.773804 -17.361884 L3.21699 -17.361884 L3.21699 -16.877298 L4.773804 -16.877298 L4.773804 -17.361884 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_33">
+<path d="M4.198845 -17.029073 L4.198845 -16.887562 L4.198845 -17.029073 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_34">
+<path d="M4.598845 -17.029073 L4.598845 -16.887562 L4.598845 -17.029073 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_35">
+<path d="M2.261836 -16.868386 L2.400103 -16.630267 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_2" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="2.282318 -16.880211 2.241353 -16.85656 2.220209 -16.940484 2.220209 -16.940484"></polygon>
+<g id="Lwpline_36">
+<path d="M2.000103 -17.105866 L2.000103 -16.479599 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_37">
+<path d="M2.400103 -16.630267 L2.400103 -16.479599 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_38">
+<path d="M2.713845 -17.398686 L1.67007 -17.398686 L1.67007 -16.478598 L2.713845 -16.478598 L2.713845 -17.398686 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_39">
+<path d="M6 -16.6 L6 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_40">
+<path d="M6 -16.828348 L6 -16.684331 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_3" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="3.532746 -17.096411 3.565289 -17.039975 3.597893 -17.096375 3.597893 -17.096375"></polygon>
+<g id="Lwpline_41">
+<path d="M2.205064 -16.967626 L2.205064 -17.105866 L2.000103 -17.105866 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="INSERT_3">
+<g transform="matrix(-1 -1.2246064e-016 1.2246064e-016 -1 2.205064 -16.967626)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="Lwpline_42">
+<path d="M3.4 -16.4672 L3.4 -16.877298 " style="color:#000000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_43">
+<path d="M2.415744 -16.630267 A0.015641 0.015641 0 0 0 2.384462 -16.630267 A0.015641 0.015641 0 0 0 2.415744 -16.630267 " style="color:#000000;stroke:currentColor;stroke-width:0.03128100000000;"></path>
+</g>
+<g id="INSERT_4">
+<g transform="matrix(-1 -1.2246064e-016 1.2246064e-016 -1 2.594745 -16.967856)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="TEXT_175" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.362754" y="-17.033781">+</text>
+</g>
+<g id="Lwpline_44">
+<path d="M3.460831 -16.999949 L3.4 -16.999949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_45">
+<path d="M3.4 -17 L3.4 -16.877298 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_46">
+<path d="M4.517241 -14.76 L4.682759 -14.76 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_47">
+<path d="M4.583448 -14.693793 L4.616552 -14.693793 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_48">
+<path d="M4.550344 -14.726896 L4.649656 -14.726896 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_49">
+<path d="M4.579 -14.8 A0.021 0.021 0 0 0 4.621 -14.8 A0.021 0.021 0 0 0 4.579 -14.8 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="Lwpline_50">
+<path d="M4.579 -15.6 A0.021 0.021 0 0 0 4.621 -15.6 A0.021 0.021 0 0 0 4.579 -15.6 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="Lwpline_51">
+<path d="M3.8 -16.877298 L3.8 -16.4672 " style="color:#000000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_52">
+<path d="M4.6 -16.877298 L4.6 -16.456428 " style="color:#000000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_53">
+<path d="M4.2 -16.456428 L4.2 -16.877298 " style="color:#000000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="INSERT_5">
+<g transform="matrix(-1.8369095e-016 1 -1 -1.8369095e-016 3.736443 -17)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="TEXT_187" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.8367" y="-17.033781">-</text>
+</g>
+<g id="Lwpline_54">
+<path d="M3.8 -17 L3.8 -16.877298 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_1" rx="0.122416" ry="0.122416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_2" rx="0.121416" ry="0.121416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_3" rx="0.120416" ry="0.120416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_4" rx="0.119416" ry="0.119416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_5" rx="0.118416" ry="0.118416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_6" rx="0.117416" ry="0.117416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_7" rx="0.116416" ry="0.116416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_8" rx="0.115416" ry="0.115416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_9" rx="0.114416" ry="0.114416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_10" rx="0.113416" ry="0.113416" style="stroke:#000000"></ellipse>
+<ellipse cx="4.399372" cy="-17.144249" id="CIRCLE_11" rx="0.112416" ry="0.112416" style="stroke:#000000"></ellipse>
+<g id="TEXT_188" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.399372" y="-17.083515">M</text>
+</g>
+<g id="Lwpline_55">
+<path d="M4.300281 -17.079548 L4.235471 -17.079548 L4.235471 -17.20895 L4.300281 -17.20895 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_56">
+<path d="M4.497348 -17.20895 L4.562158 -17.20895 L4.562158 -17.079548 L4.497348 -17.079548 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_57">
+<path d="M6.979 -14 A0.021 0.021 0 0 0 7.021 -14 A0.021 0.021 0 0 0 6.979 -14 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="Lwpline_58">
+<path d="M9.579 -14.2 A0.021 0.021 0 0 0 9.621 -14.2 A0.021 0.021 0 0 0 9.579 -14.2 " style="color:#000000;stroke:currentColor;stroke-width:0.04200000000000;"></path>
+</g>
+<g id="TEXT_197" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-11.755">12</text>
+</g>
+<g id="TEXT_210" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-9.355">23</text>
+</g>
+<g id="TEXT_211" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-9.555">22</text>
+</g>
+<g id="TEXT_212" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-9.755">21</text>
+</g>
+<g id="TEXT_213" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-9.955">20</text>
+</g>
+<g id="TEXT_214" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-10.155">19</text>
+</g>
+<g id="TEXT_215" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-10.555">18</text>
+</g>
+<g id="TEXT_216" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-10.955">16</text>
+</g>
+<g id="TEXT_217" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-10.755">17</text>
+</g>
+<g id="TEXT_218" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-11.155">15</text>
+</g>
+<g id="TEXT_219" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-11.555">13</text>
+</g>
+<g id="TEXT_220" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-11.355">14</text>
+</g>
+<g id="TEXT_232" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-13.155">6</text>
+</g>
+<g id="TEXT_233" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-11.955">11</text>
+</g>
+<g id="TEXT_234" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-12.355">10</text>
+</g>
+<g id="TEXT_235" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-12.555">9</text>
+</g>
+<g id="TEXT_236" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-12.755">8</text>
+</g>
+<g id="TEXT_237" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-12.955">7</text>
+</g>
+<g id="TEXT_238" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-13.555">4</text>
+</g>
+<g id="TEXT_239" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-13.355">5</text>
+</g>
+<g id="TEXT_240" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-13.755">3</text>
+</g>
+<g id="TEXT_241" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-13.955">2</text>
+</g>
+<g id="TEXT_242" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-14.355">1</text>
+</g>
+<g id="Lwpline_59">
+<path d="M12.2 -16.6 L12.2 -16 L7 -16 L7.2 -16.2 L10.4 -16.2 L10.4 -16.639582 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_60">
+<path d="M10.279153 -17.590228 L10.279153 -16.960233 L11.104201 -16.960233 L11.104201 -17.590228 L10.279153 -17.590228 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_61">
+<path d="M8.079153 -17.590228 L8.079153 -16.960233 L8.904201 -16.960233 L8.904201 -17.590228 L8.079153 -17.590228 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_62">
+<path d="M7 -17.488951 L7 -16.684331 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_63">
+<path d="M6.399967 -17.488951 L6.399949 -17.167518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_64">
+<path d="M10.523882 -17.299949 L10.4 -17.299949 L10.4 -16.960233 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_65">
+<path d="M11 -16.960233 L11.000125 -17.3 L10.861366 -17.3 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_66">
+<path d="M8.663051 -17.299949 L8.8 -17.299949 L8.8 -16.960233 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_67">
+<path d="M8.323882 -17.299949 L8.2 -17.299949 L8.2 -16.960233 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_68">
+<path d="M11 -16.8 L11 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_69">
+<path d="M8.8 -16.8 L8.8 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_70">
+<path d="M8.2 -16.8 L8.2 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_71">
+<path d="M7 -16.6 L7 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_72">
+<path d="M6.4 -16.6 L6.4 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_73">
+<path d="M6.4 -16.828348 L6.4 -16.684331 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="INSERT_6">
+<g transform="matrix(1 0 0 1 7 -16)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="TEXT_256" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.449027" y="-17.23217">SSA</text>
+</g>
+<g id="Lwpline_74">
+<path d="M10.4 -16.6 L10.4 -16.8 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_75">
+<path d="M6.4 -17.488951 L7 -17.488951 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="INSERT_7">
+<g transform="matrix(1 0 0 1 6.399967 -17.488951)">
+<use style="color:#000000" xlink:href="#BLK_1_12D"></use>
+</g>
+</g>
+<g id="Lwpline_76">
+<path d="M12.079153 -17.590228 L12.079153 -16.960233 L12.904201 -16.960233 L12.904201 -17.590228 L12.079153 -17.590228 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_77">
+<path d="M12.8 -16.960233 L12.800125 -17.3 L12.661366 -17.3 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_78">
+<path d="M12.323882 -17.299949 L12.2 -17.299949 L12.2 -16.960233 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_79">
+<path d="M12.8 -16.8 L12.8 -15.888862 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_80">
+<path d="M12.2 -16.8 L12.2 -16.6 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_81">
+<path d="M0.6 -13.8 L1.8 -13.8 L1.8 -6.2 L8.6 -6.2 L8.6 -1.6 L10.3097 -1.6 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_82">
+<path d="M10.4 -1.5097 L10.4 -0.8 L9.4 -0.8 L9.2638517 -0.66385174 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_83">
+<path d="M0.6 -14.60425 L1.99575 -14.60425 L1.99575 -16.4 " style="color:#00B200;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_84">
+<path d="M0.6 -14.59175 L2.00825 -14.59175 L2.00825 -16.4 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_85">
+<path d="M0.6 -14.40425 L9.4017604 -14.40425 L9.5391535 -14.266857 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_86">
+<path d="M0.6 -14.39175 L9.3965827 -14.39175 L9.5303146 -14.258018 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_87">
+<path d="M5.99575 -15.8 L5.99575 -14.20425 L0.6 -14.20425 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_88">
+<path d="M6.00825 -15.8 L6.00825 -14.19175 L0.6 -14.19175 " style="color:#FF8000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_89">
+<path d="M14 -12.80425 L0.6 -12.80425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_90">
+<path d="M14 -12.79175 L0.6 -12.79175 " style="color:#323232;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_91">
+<path d="M14 -12.60425 L0.6 -12.60425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_92">
+<path d="M14 -12.59175 L0.6 -12.59175 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_93">
+<path d="M14 -12.40425 L0.6 -12.40425 " style="color:#00B200;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_94">
+<path d="M14 -12.39175 L0.6 -12.39175 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_95">
+<path d="M0.6 -11.80425 L14 -11.80425 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_96">
+<path d="M0.6 -11.79175 L14 -11.79175 " style="color:#00FF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_97">
+<path d="M14 -11.00425 L0.6 -11.00425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_98">
+<path d="M14 -10.99175 L0.6 -10.99175 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_99">
+<path d="M14 -10.80425 L0.6 -10.80425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_100">
+<path d="M14 -10.79175 L0.6 -10.79175 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_101">
+<path d="M0.6 -9.80425 L3.59575 -9.80425 L3.59575 -10.20176 L3.7331578 -10.339168 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_102">
+<path d="M0.6 -9.79175 L3.60825 -9.79175 L3.60825 -10.196583 L3.7419966 -10.330329 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_103">
+<path d="M14 -9.40425 L0.6 -9.40425 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_104">
+<path d="M14 -9.39175 L0.6 -9.39175 " style="color:#FF0040;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_105">
+<path d="M0.6 -9.20425 L14 -9.20425 " style="color:#FF0040;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_106">
+<path d="M0.6 -9.19175 L14 -9.19175 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_107">
+<path d="M6.39575 -15.8 L6.39575 -9.00425 L0.6 -9.00425 " style="color:#FF8000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_108">
+<path d="M6.40825 -15.8 L6.40825 -8.99175 L0.6 -8.99175 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_109">
+<path d="M0.6 -8.80425 L14 -8.80425 " style="color:#00FFFF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_110">
+<path d="M0.6 -8.79175 L14 -8.79175 " style="color:#FF8000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_111">
+<path d="M14 -9.00425 L6.59575 -9.00425 L6.59575 -8.60425 L0.6 -8.60425 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_112">
+<path d="M14 -8.99175 L6.60825 -8.99175 L6.60825 -8.59175 L0.6 -8.59175 " style="color:#00FF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_113">
+<path d="M8.19575 -15.8 L8.19575 -7.80425 L0.6 -7.80425 " style="color:#FF8000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_114">
+<path d="M8.20825 -15.8 L8.20825 -7.79175 L0.6 -7.79175 " style="color:#323232;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_115">
+<path d="M0.6 -7.40425 L14 -7.40425 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_116">
+<path d="M0.6 -7.39175 L14 -7.39175 " style="color:#00FF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_117">
+<path d="M6.99575 -14.0903 L6.99575 -15.8 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_118">
+<path d="M7.00825 -14.0903 L7.00825 -15.8 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_119">
+<path d="M9.5331431 -14.139153 L9.3982396 -14.00425 L7.0903 -14.00425 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_120">
+<path d="M9.5419819 -14.130315 L9.4034173 -13.99175 L7.0903 -13.99175 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_121">
+<path d="M8.79575 -15.8 L8.79575 -12.20425 L3.59575 -12.20425 L3.59575 -10.59824 L3.7331578 -10.460832 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_122">
+<path d="M8.80825 -15.8 L8.80825 -12.19175 L3.60825 -12.19175 L3.60825 -10.603417 L3.7419966 -10.469671 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_123">
+<path d="M2.39575 -16.4 L2.39575 -14.59575 L4.20425 -14.59575 L4.20425 -16.389228 " style="color:#FF0040;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_124">
+<path d="M2.40825 -16.4 L2.40825 -14.60825 L4.19175 -14.60825 L4.19175 -16.389228 " style="color:#323232;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_125">
+<path d="M3.39575 -16.4 L3.39575 -15.4 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_126">
+<path d="M3.40825 -16.4 L3.40825 -15.4 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_127">
+<path d="M3.79575 -16.4 L3.79575 -15.4 " style="color:#323232;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_128">
+<path d="M3.80825 -16.4 L3.80825 -15.4 " style="color:#FF8000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_129">
+<path d="M12.79575 -15.8 L12.79575 -13.99575 L14 -13.99575 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_130">
+<path d="M12.80825 -15.8 L12.80825 -14.00825 L14 -14.00825 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_131">
+<path d="M10.99575 -15.8 L10.99575 -8.59575 L14 -8.59575 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_132">
+<path d="M11.00825 -15.8 L11.00825 -8.60825 L14 -8.60825 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_133">
+<path d="M14 -14.40425 L9.7982396 -14.40425 L9.6608465 -14.266857 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_134">
+<path d="M14 -14.39175 L9.8034173 -14.39175 L9.6696854 -14.258018 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_135">
+<path d="M14 -13.80425 L7.2017604 -13.80425 L7.0668572 -13.939153 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_136">
+<path d="M14 -13.79175 L7.1965827 -13.79175 L7.0580184 -13.930314 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_137">
+<path d="M6.99575 -13.9097 L6.99575 -13.59575 L14 -13.59575 " style="color:#FF00FF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_138">
+<path d="M7.00825 -13.9097 L7.00825 -13.60825 L14 -13.60825 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_139">
+<path d="M14 -12.00425 L9.80425 -12.00425 L9.80425 -14.00176 L9.6668569 -14.139153 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_140">
+<path d="M14 -11.99175 L9.79175 -11.99175 L9.79175 -13.996583 L9.6580181 -14.130315 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_141">
+<path d="M14 -11.40425 L1.99575 -11.40425 L1.99575 -1.8 " style="color:#00FF00;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_142">
+<path d="M14 -11.39175 L2.00825 -11.39175 L2.00825 -1.8 " style="color:#323232;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_143">
+<path d="M14 -11.20425 L3.79575 -11.20425 L3.79575 -10.490279 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_144">
+<path d="M14 -11.19175 L3.80825 -11.19175 L3.80825 -10.490279 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_145">
+<path d="M14 -10.60425 L3.9982396 -10.60425 L3.8608318 -10.466842 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_146">
+<path d="M14 -10.59175 L4.0034173 -10.59175 L3.8696706 -10.458003 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_147">
+<path d="M14 -10.20425 L9.19575 -10.20425 L9.19575 -3.2 " style="color:#E5AC00;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_148">
+<path d="M14 -10.19175 L9.20825 -10.19175 L9.20825 -3.2 " style="color:#323232;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_149">
+<path d="M14 -10.00425 L9.79575 -10.00425 L9.79575 -3.2 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_150">
+<path d="M14 -9.99175 L9.80825 -9.99175 L9.80825 -3.2 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_151">
+<path d="M14 -9.60425 L3.80425 -9.60425 L3.80425 -10.309721 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_152">
+<path d="M14 -9.59175 L3.79175 -9.59175 L3.79175 -10.309721 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_153">
+<path d="M14 -8.20425 L6.39575 -8.20425 L6.39575 -1.8 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_154">
+<path d="M14 -8.19175 L6.40825 -8.19175 L6.40825 -1.8 " style="color:#00FFFF;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_155">
+<path d="M3.79575 -1.8 L3.79575 -8.00425 L14 -8.00425 " style="color:#002CB2;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_156">
+<path d="M3.80825 -1.8 L3.80825 -7.99175 L14 -7.99175 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_157">
+<path d="M0.6 -7.20425 L14 -7.20425 " style="color:#E5AC00;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_158">
+<path d="M0.6 -7.19175 L14 -7.19175 " style="color:#00FFFF;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_159">
+<path d="M14 -7.00425 L0.6 -7.00425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_160">
+<path d="M14 -6.99175 L0.6 -6.99175 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_161">
+<path d="M14 -6.80425 L0.6 -6.80425 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_162">
+<path d="M14 -6.79175 L0.6 -6.79175 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_163">
+<path d="M14 -6.60425 L0.6 -6.60425 " style="color:#AFAFAF;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_164">
+<path d="M14 -6.59175 L0.6 -6.59175 " style="color:#FF0000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_165">
+<path d="M3.39575 -1.8 L3.39575 -5.79575 L0.6 -5.79575 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_166">
+<path d="M3.40825 -1.8 L3.40825 -5.80825 L0.6 -5.80825 " style="color:#00FF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_167">
+<path d="M0.6 -5.20425 L4.79575 -5.20425 L4.79575 -5.80425 L11.5097 -5.80425 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_168">
+<path d="M0.6 -5.19175 L4.80825 -5.19175 L4.80825 -5.79175 L11.5097 -5.79175 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_169">
+<path d="M0.6 -5.00425 L4.80425 -5.00425 L4.80425 -1.8 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_170">
+<path d="M0.6 -4.99175 L4.79175 -4.99175 L4.79175 -1.8 " style="color:#FF0040;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_171">
+<path d="M2.39575 -1.8 L2.39575 -6.40425 L9.59575 -6.40425 L9.59575 -14.1097 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_172">
+<path d="M2.40825 -1.8 L2.40825 -6.39175 L9.60825 -6.39175 L9.60825 -14.1097 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_173">
+<path d="M11.533143 -5.7391535 L11.39824 -5.60425 L5.19575 -5.60425 L5.19575 -1.8 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_174">
+<path d="M11.541982 -5.7303146 L11.403417 -5.59175 L5.20825 -5.59175 L5.20825 -1.8 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_175">
+<path d="M14 -6.00425 L11.79824 -6.00425 L11.660847 -5.8668569 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_176">
+<path d="M14 -5.99175 L11.803417 -5.99175 L11.669685 -5.8580181 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_177">
+<path d="M14 -5.60425 L11.80176 -5.60425 L11.666857 -5.7391535 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_178">
+<path d="M14 -5.59175 L11.796583 -5.59175 L11.658018 -5.7303146 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_179">
+<path d="M9.6903 -14.20425 L11.60425 -14.20425 L11.60425 -5.8903 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_180">
+<path d="M9.6903 -14.19175 L11.59175 -14.19175 L11.59175 -5.8903 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_181">
+<path d="M10.99575 -3.2 L10.99575 -5.00425 L14 -5.00425 " style="color:#00FF00;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_182">
+<path d="M11.00825 -3.2 L11.00825 -4.99175 L14 -4.99175 " style="color:#FF8000;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_183">
+<path d="M11.79575 -3.2 L11.79575 -4.80425 L14 -4.80425 " style="color:#B28600;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_184">
+<path d="M11.80825 -3.2 L11.80825 -4.79175 L14 -4.79175 " style="color:#00FFFF;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_185">
+<path d="M11.59575 -5.7097 L11.59575 -4.39575 L14 -4.39575 " style="color:#FF0000;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_186">
+<path d="M11.60825 -5.7097 L11.60825 -4.40825 L14 -4.40825 " style="color:#FFFF00;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="Lwpline_187">
+<path d="M7 -1.8 L7 -2.6 L7.8 -2.6 L7.8 -0.6 L9.108 -0.6 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_188">
+<path d="M9.2650538 -0.53494618 L9.4 -0.4 L11.8 -0.4 L11.8 -2.4 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_189">
+<path d="M9.2 -2.4 L9.2 -0.692 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_190">
+<path d="M11 -2.4 L11 -0.6 L9.292 -0.6 " style="color:#FF0000;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_191">
+<path d="M4.6 -15.508 L4.6 -15.383 M4.6 -15.3205 L4.6 -15.1955 M4.6 -15.133 L4.6 -15.008 M4.6 -14.9455 L4.6 -14.890279 " style="color:#323232;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_192">
+<path d="M4.6 -16.4 L4.6 -15.692 " style="color:#323232;stroke:currentColor;stroke-width:0.02500000000000;"></path>
+</g>
+<g id="Lwpline_193">
+<path d="M14 -11.60425 L2.20425 -11.60425 L2.20425 -14.80425 L0.6 -14.80425 " style="color:#323232;stroke:currentColor;stroke-width:0.01650000000000;"></path>
+</g>
+<g id="Lwpline_194">
+<path d="M14 -11.59175 L2.19175 -11.59175 L2.19175 -14.79175 L0.6 -14.79175 " style="color:#D2D2D2;stroke:currentColor;stroke-width:0.00850000000000;"></path>
+</g>
+<g id="TEXT_305" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="14.2" y="-4.355">41</text>
+</g>
+<g id="TEXT_306" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.09" y="-0.09">166712</text>
+</g>
+<g id="TEXT_307" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.09" y="-0.09">166712</text>
+</g>
+</g>
+<g id="Layer_1_COMPLOC" style="color:#00FF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_3" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.99963" y="-0.467761">OF ENGINE)</text>
+</g>
+<g id="TEXT_4" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-0.467761">(LEFT SIDE OF</text>
+</g>
+<g id="TEXT_5" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-0.322047">TRANSMISSION)</text>
+</g>
+<g id="TEXT_6" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.443422">(LEFT REAR</text>
+</g>
+<g id="TEXT_7" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.297708">CORNER OF</text>
+</g>
+<g id="TEXT_8" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.151908">ENGINE COMPT)</text>
+</g>
+<g id="TEXT_23" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.99963" y="-0.613475">(RIGHT SIDE</text>
+</g>
+<g id="TEXT_51" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.39341" y="-1.300422">ENG COMPT)</text>
+</g>
+<g id="TEXT_52" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.39341" y="-1.446136">(RIGHT REAR OF</text>
+</g>
+<g id="TEXT_53" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-0.467761">OF INTAKE</text>
+</g>
+<g id="TEXT_54" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-0.321961">MANIFOLD)</text>
+</g>
+<g id="TEXT_55" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.1579807" y="-0.10621603">COMPT)</text>
+</g>
+<g id="TEXT_56" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.1579807" y="-0.25193003">(LEFT OF ENG</text>
+</g>
+<g id="TEXT_60" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-0.613475">(ON LEFT SIDE</text>
+</g>
+<g id="Lwpline_16">
+<path d="M10.922027 -1.483613 L12.340727 -1.483613 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="TEXT_88" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.814199" y="-6.1012689">ENGINE COMPT)</text>
+</g>
+<g id="Lwpline_17">
+<path d="M11.757175 -6.0962555 L11.658505 -5.9494492 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="TEXT_107" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.814199" y="-6.2469832">(RIGHT REAR OF</text>
+</g>
+<g id="TEXT_127" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.8958093" y="-10.036238">OF ENGINE COMPT)</text>
+</g>
+<g id="Lwpline_19">
+<path d="M5.8657878 -14.000381 L6.4748728 -14.000381 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="TEXT_163" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.8958093" y="-10.181953">(RIGHT REAR SIDE</text>
+</g>
+<g id="TEXT_164" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="5.8113771" y="-14.013273">(RIGHT REAR OF</text>
+</g>
+<g id="TEXT_165" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="5.8113771" y="-13.867558">ENGINE COMPT)</text>
+</g>
+<g id="TEXT_167" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.9782662" y="-17.551441">(AT FUEL TANK)</text>
+</g>
+<g id="TEXT_191" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.2" y="-17.717408">(UNDER RIGHT SIDE OF DASH)</text>
+</g>
+<g id="TEXT_194" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.6" y="-14.523296">ENGINE COMPT)</text>
+</g>
+<g id="TEXT_257" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.6" y="-14.67636">(LEFT REAR OF</text>
+</g>
+<g id="TEXT_300" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.6824194" y="-15.144388">(LEFT FRONT</text>
+</g>
+<g id="TEXT_301" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.6824194" y="-14.998673">OF ENGINE</text>
+</g>
+<g id="TEXT_302" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.6824194" y="-14.852959">COMPT)</text>
+</g>
+</g>
+<g id="Layer_1_BESTVIEW" style="color:#FFFF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_9" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-0.904904">SHAFT</text>
+</g>
+<g id="TEXT_10" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-0.613475">SENSOR</text>
+</g>
+<g id="TEXT_11" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-0.75919">SPEED (OSS)</text>
+</g>
+<g id="TEXT_12" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.59963" y="-1.050618">OUTPUT</text>
+</g>
+<g id="TEXT_13" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.589137">VALVE</text>
+</g>
+<g id="TEXT_14" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-1.050618">EVAP</text>
+</g>
+<g id="TEXT_15" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.904904">CANISTER</text>
+</g>
+<g id="TEXT_16" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.19963" y="-0.75919">PURGE</text>
+</g>
+<g id="TEXT_20" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.99963" y="-0.75919">SOLENOID</text>
+</g>
+<g id="TEXT_21" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.99963" y="-1.050618">EGR VACUUM</text>
+</g>
+<g id="TEXT_22" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.99963" y="-0.904904">REGULATOR</text>
+</g>
+<g id="TEXT_58" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-1.050618">IDLE AIR</text>
+</g>
+<g id="TEXT_59" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-0.904904">CONTROL</text>
+</g>
+<g id="TEXT_61" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.722729" y="-0.75919">VALVE</text>
+</g>
+<g id="TEXT_78" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.985767" y="-2.679484">INJECTORS</text>
+</g>
+<g id="TEXT_79" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.985767" y="-2.825198">FUEL</text>
+</g>
+<g id="TEXT_189" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.2" y="-17.571694">INERTIA FUEL</text>
+</g>
+<g id="TEXT_190" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.2" y="-17.425979">SHUT-OFF SWITCH</text>
+</g>
+<g id="TEXT_243" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.175845" y="-17.507061">ELECTRONIC</text>
+</g>
+<g id="TEXT_244" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.175845" y="-17.361346">PRESSURE</text>
+</g>
+<g id="TEXT_245" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.175845" y="-17.215632">CONTROL</text>
+</g>
+<g id="TEXT_246" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.175845" y="-17.069918">SOLENOID</text>
+</g>
+<g id="TEXT_247" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="7.184745" y="-17.382853">SOLENOIDS</text>
+</g>
+<g id="TEXT_260" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="8.980485" y="-17.065988">SENSOR</text>
+</g>
+<g id="TEXT_261" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="8.980485" y="-17.211702">TEMPERATURE</text>
+</g>
+<g id="TEXT_262" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="8.980485" y="-17.357416">FLUID</text>
+</g>
+<g id="TEXT_263" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="7.184745" y="-17.528568">SHIFT</text>
+</g>
+<g id="TEXT_264" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.744247" y="-17.779968">4R70W TRANSMISSION</text>
+</g>
+<g id="TEXT_265" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="8.980485" y="-17.50313">TRANSMISSION</text>
+</g>
+<g id="TEXT_268" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.968615" y="-17.064716">SOLENOID</text>
+</g>
+<g id="TEXT_269" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.968615" y="-17.210431">CLUTCH</text>
+</g>
+<g id="TEXT_270" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.968615" y="-17.356145">CONVERTER</text>
+</g>
+<g id="TEXT_271" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.968615" y="-17.501859">TORQUE</text>
+</g>
+<g id="TEXT_273" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.9782662" y="-17.405731">FUEL PUMP ASSEMBLY</text>
+</g>
+</g>
+<g id="Layer_1_WCOLOR" style="color:#00FFFF;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_17" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 4.396614 0.32164015)">
+<text x="2.3591271" y="-2.0674866">RED/YEL</text>
+</g>
+<g id="TEXT_18" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 3.996614 -0.078359854)">
+<text x="1.9591271" y="-2.0674866">LT GRN/BLK</text>
+</g>
+<g id="TEXT_19" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 5.396614 1.3216401)">
+<text x="3.3591271" y="-2.0674866">BRN/LT GRN</text>
+</g>
+<g id="TEXT_24" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 5.796614 1.7216401)">
+<text x="3.7591271" y="-2.0674866">DK BLU/YEL</text>
+</g>
+<g id="TEXT_25" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 6.796614 2.7216401)">
+<text x="4.7591271" y="-2.0674866">BRN/PNK</text>
+</g>
+<g id="TEXT_26" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 7.196614 3.1216401)">
+<text x="5.1591271" y="-2.0674866">RED/YEL</text>
+</g>
+<g id="TEXT_27" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-5.8460157">BRN/LT GRN</text>
+</g>
+<g id="TEXT_28" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-5.2460157">RED/YEL</text>
+</g>
+<g id="TEXT_29" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-5.0460157">BRN/PNK</text>
+</g>
+<g id="TEXT_30" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-6.6460157">GRY/RED</text>
+</g>
+<g id="TEXT_31" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-6.8460157">BRN/WHT</text>
+</g>
+<g id="TEXT_32" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-7.0460157">GRY/WHT</text>
+</g>
+<g id="TEXT_33" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-7.2460157">TAN/LT BLU</text>
+</g>
+<g id="TEXT_34" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-7.4460157">RED/LT GRN</text>
+</g>
+<g id="TEXT_35" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-7.8460157">ORG/BLK</text>
+</g>
+<g id="TEXT_36" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-8.8460157">LT BLU/ORG</text>
+</g>
+<g id="TEXT_37" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-8.6460157">WHT/LT GRN</text>
+</g>
+<g id="TEXT_48" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-7.6460157">PNK</text>
+</g>
+<g id="TEXT_62" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 8.396614 4.3216401)">
+<text x="6.3591271" y="-2.0674866">WHT/LT BLU</text>
+</g>
+<g id="TEXT_63" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 8.996614 4.9216401)">
+<text x="6.9591271" y="-2.0674866">RED</text>
+</g>
+<g id="TEXT_64" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.333122" y="-1.156278">RED</text>
+</g>
+<g id="TEXT_66" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.122222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_67" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.722222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_70" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.322222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_71" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.922222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_74" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.722222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_75" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.322222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_80" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.122222" y="-3.559375">TAN/</text>
+</g>
+<g id="TEXT_81" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.122222" y="-3.41366">BLK</text>
+</g>
+<g id="TEXT_82" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.722222" y="-3.559375">BRN/</text>
+</g>
+<g id="TEXT_83" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.722222" y="-3.41366">YEL</text>
+</g>
+<g id="TEXT_84" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.922222" y="-3.559375">GRN/</text>
+</g>
+<g id="TEXT_85" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.322222" y="-3.41366">TAN</text>
+</g>
+<g id="TEXT_86" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.922222" y="-3.705089">LT</text>
+</g>
+<g id="TEXT_87" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.922222" y="-3.41366">ORG</text>
+</g>
+<g id="TEXT_89" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-4.4460157">RED/YEL</text>
+</g>
+<g id="TEXT_90" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-6.0460157">RED/YEL</text>
+</g>
+<g id="TEXT_91" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-5.6460157">RED/YEL</text>
+</g>
+<g id="TEXT_92" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-4.6460157">WHT</text>
+</g>
+<g id="TEXT_93" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-4.8460157">BRN/LT BLU</text>
+</g>
+<g id="TEXT_94" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-5.0460157">LT GRN/ORG</text>
+</g>
+<g id="TEXT_95" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.722222" y="-3.705089">BRN/</text>
+</g>
+<g id="TEXT_96" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.722222" y="-3.41366">BLU</text>
+</g>
+<g id="TEXT_97" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.722222" y="-3.559375">LT</text>
+</g>
+<g id="TEXT_98" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.322222" y="-3.41366">WHT</text>
+</g>
+<g id="TEXT_106" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-7.6460157">PNK</text>
+</g>
+<g id="TEXT_108" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-6.6460157">GRY/RED</text>
+</g>
+<g id="TEXT_109" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-6.8460157">BRN/WHT</text>
+</g>
+<g id="TEXT_110" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-7.0460157">GRY/WHT</text>
+</g>
+<g id="TEXT_111" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-7.2460157">TAN/LT BLU</text>
+</g>
+<g id="TEXT_112" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-7.4460157">RED/LT GRN</text>
+</g>
+<g id="TEXT_113" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-8.0460157">DK BLU/YEL</text>
+</g>
+<g id="TEXT_114" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-8.2460157">WHT/LT BLU</text>
+</g>
+<g id="TEXT_115" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-8.6460157">WHT/YEL</text>
+</g>
+<g id="TEXT_116" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-8.8460157">LT BLU/ORG</text>
+</g>
+<g id="TEXT_130" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-14.646016">DK GRN/YEL</text>
+</g>
+<g id="TEXT_131" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-10.846016">GRY/RED</text>
+</g>
+<g id="TEXT_132" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-9.4460157">RED/PNK</text>
+</g>
+<g id="TEXT_133" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-12.446016">DK GRN/VIO</text>
+</g>
+<g id="TEXT_134" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-12.646016">GRY/RED</text>
+</g>
+<g id="TEXT_135" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-11.046016">GRY/RED</text>
+</g>
+<g id="TEXT_136" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-9.8460157">GRY/RED</text>
+</g>
+<g id="TEXT_137" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-9.2410817">PNK/WHT</text>
+</g>
+<g id="TEXT_138" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-9.0460157">ORG/YEL</text>
+</g>
+<g id="TEXT_139" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-11.846016">BRN/LT GRN</text>
+</g>
+<g id="TEXT_140" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-12.846016">GRY/BLK</text>
+</g>
+<g id="TEXT_141" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-14.246016">VIO/ORG</text>
+</g>
+<g id="TEXT_142" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-14.446016">RED/YEL</text>
+</g>
+<g id="TEXT_154" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-13.046016">RED</text>
+</g>
+<g id="TEXT_155" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-13.846016">RED</text>
+</g>
+<g id="TEXT_157" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-13.246016">RED</text>
+</g>
+<g id="TEXT_158" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-13.446016">RED</text>
+</g>
+<g id="TEXT_171" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 19.033627 -12.341683)">
+<text x="3.3459721" y="-15.717654">YEL/WHT</text>
+</g>
+<g id="TEXT_172" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 18.190717 -14.245485)">
+<text x="1.972616" y="-16.248101">DK GRN/YEL</text>
+</g>
+<g id="TEXT_173" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 18.590717 -13.845485)">
+<text x="2.372616" y="-16.248101">PNK/BLK</text>
+</g>
+<g id="TEXT_174" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.194945 -13.415703)">
+<text x="3.389621" y="-16.835324">NCA</text>
+</g>
+<g id="TEXT_176" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.863968 -11.718736)">
+<text x="4.572616" y="-16.321352">BLK</text>
+</g>
+<g id="TEXT_177" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 19.433627 -11.941683)">
+<text x="3.7459721" y="-15.717654">BLK/ORG</text>
+</g>
+<g id="TEXT_178" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.463968 -12.118736)">
+<text x="4.172616" y="-16.321352">PNK/BLK</text>
+</g>
+<g id="TEXT_181" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.063968 -10.918736)">
+<text x="4.572616" y="-15.521352">BLK</text>
+</g>
+<g id="TEXT_182" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 21.260021 -9.314789)">
+<text x="5.972616" y="-15.317405">VIO/ORG</text>
+</g>
+<g id="TEXT_184" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 21.37794 -12.232708)">
+<text x="4.572616" y="-16.835324">NCA</text>
+</g>
+<g id="TEXT_185" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.994945 -12.615703)">
+<text x="4.189621" y="-16.835324">NCA</text>
+</g>
+<g id="TEXT_186" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.57794 -13.032708)">
+<text x="3.772616" y="-16.835324">NCA</text>
+</g>
+<g id="TEXT_192" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="7.7681365" y="-14.058011">VIO/WHT</text>
+</g>
+<g id="TEXT_196" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-11.846016">BRN/LT GRN</text>
+</g>
+<g id="TEXT_198" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-9.4460157">RED/PNK</text>
+</g>
+<g id="TEXT_199" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-11.046016">GRY/RED</text>
+</g>
+<g id="TEXT_200" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-10.846016">GRY/RED</text>
+</g>
+<g id="TEXT_201" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-10.646016">GRY/RED</text>
+</g>
+<g id="TEXT_202" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-9.6460157">GRY/RED</text>
+</g>
+<g id="TEXT_203" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-9.2460157">PNK/WHT</text>
+</g>
+<g id="TEXT_204" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-11.446016">LT GRN/BLK</text>
+</g>
+<g id="TEXT_205" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-11.246016">GRY/RED</text>
+</g>
+<g id="TEXT_206" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-9.0460157">WHT/LT GRN</text>
+</g>
+<g id="TEXT_207" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-9.8460157">TAN</text>
+</g>
+<g id="TEXT_208" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-10.046016">BRN/YEL</text>
+</g>
+<g id="TEXT_209" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-10.246016">TAN/BLK</text>
+</g>
+<g id="TEXT_221" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-12.046016">RED/YEL</text>
+</g>
+<g id="TEXT_222" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-12.646016">GRY/RED</text>
+</g>
+<g id="TEXT_223" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-14.446016">RED/YEL</text>
+</g>
+<g id="TEXT_224" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-12.446016">DK GRN/VIO</text>
+</g>
+<g id="TEXT_225" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-12.846016">GRY/BLK</text>
+</g>
+<g id="TEXT_226" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-13.046016">RED</text>
+</g>
+<g id="TEXT_227" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-13.246016">RED</text>
+</g>
+<g id="TEXT_228" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-13.446016">RED</text>
+</g>
+<g id="TEXT_229" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-13.646016">VIO/WHT</text>
+</g>
+<g id="TEXT_230" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-13.846016">VIO/WHT</text>
+</g>
+<g id="TEXT_231" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-14.046016">VIO/YEL</text>
+</g>
+<g id="TEXT_249" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 24.060021 -6.514789)">
+<text x="8.772616" y="-15.317405">GRY/RED</text>
+</g>
+<g id="TEXT_250" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 21.660021 -8.914789)">
+<text x="6.372616" y="-15.317405">ORG/YEL</text>
+</g>
+<g id="TEXT_251" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 22.260021 -8.314789)">
+<text x="6.972616" y="-15.317405">VIO/WHT</text>
+</g>
+<g id="TEXT_254" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 23.460021 -7.114789)">
+<text x="8.172616" y="-15.317405">ORG/BLK</text>
+</g>
+<g id="TEXT_258" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 26.289372 -4.34414)">
+<text x="10.972616" y="-15.346756">WHT/YEL</text>
+</g>
+<g id="TEXT_266" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 28.060021 -2.514789)">
+<text x="12.772616" y="-15.317405">VIO/YEL</text>
+</g>
+<g id="TEXT_272" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="8.522222" y="-2.13892">RED</text>
+</g>
+<g id="TEXT_303" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="13.919092" y="-11.646016">BLK/WHT</text>
+</g>
+<g id="TEXT_304" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="0.659546" y="-14.846016">BLK/WHT</text>
+</g>
+</g>
+<g id="Layer_1_SPLICE" style="color:#FFFF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_57" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.1579807" y="-0.39764403">S131</text>
+</g>
+<g id="TEXT_65" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.464397" y="-1.443878">S129</text>
+</g>
+<g id="TEXT_99" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.712944" y="-5.7458671">S154</text>
+</g>
+<g id="TEXT_162" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.8958093" y="-10.327667">S141</text>
+</g>
+<g id="TEXT_179" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="5.0177466" y="-15.546977">S400</text>
+</g>
+<g id="TEXT_193" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.9003068" y="-13.955381">S140</text>
+</g>
+</g>
+<g id="Layer_1_REF" style="color:#00FF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_168" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.6" y="-14.868287">SYSTEM</text>
+</g>
+<g id="TEXT_169" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.6" y="-15.014001">CLUSTER</text>
+</g>
+<g id="TEXT_170" style="font-family:Arial;font-size:0.121500000000;text-anchor:middle;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.6" y="-15.159716">INSTRUMENT</text>
+</g>
+</g>
+<g id="Layer_1_GROUND" style="color:#FFFF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_180" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.7248789" y="-14.688661">G104</text>
+</g>
+<g id="TEXT_195" style="font-family:Arial;font-size:0.121500000000;text-anchor:start;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.1378541" y="-14.160996">S155</text>
+</g>
+</g>
+<g id="Layer_1_CONN" style="color:#00FF00;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="TEXT_183" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 21.724589 -9.7630446)">
+<text x="5.980772" y="-15.773816">8</text>
+</g>
+<g id="TEXT_248" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 24.524589 -6.9630446)">
+<text x="8.780772" y="-15.773816">2</text>
+</g>
+<g id="TEXT_252" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 22.124589 -9.3630446)">
+<text x="6.380772" y="-15.773816">7</text>
+</g>
+<g id="TEXT_253" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 22.724589 -8.7630446)">
+<text x="6.980772" y="-15.773816">4</text>
+</g>
+<g id="TEXT_255" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 23.924589 -7.5630446)">
+<text x="8.180772" y="-15.773816">5</text>
+</g>
+<g id="TEXT_259" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 26.724589 -4.7630446)">
+<text x="10.980772" y="-15.773816">6</text>
+</g>
+<g id="TEXT_267" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 28.518523 -2.9413117)">
+<text x="12.788606" y="-15.759917">3</text>
+</g>
+<g id="TEXT_274" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="1.9238742" y="-1.8382886">2</text>
+</g>
+<g id="TEXT_275" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="2.3088084" y="-1.8252525">1</text>
+</g>
+<g id="TEXT_276" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.3088084" y="-1.8252525">1</text>
+</g>
+<g id="TEXT_277" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="3.7238742" y="-1.8382886">2</text>
+</g>
+<g id="TEXT_278" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="4.7238742" y="-1.8382886">2</text>
+</g>
+<g id="TEXT_279" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="5.1088084" y="-1.8252525">1</text>
+</g>
+<g id="TEXT_280" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.3238742" y="-1.8382886">2</text>
+</g>
+<g id="TEXT_281" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="6.9088084" y="-1.8252525">1</text>
+</g>
+<g id="TEXT_282" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.0724035" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_283" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.0980544" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_284" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.6980544" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_285" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="9.6724035" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_286" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.298054" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_287" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.272403" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_288" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.898054" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_289" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="10.872403" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_290" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.698054" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_291" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="11.672403" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_292" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.298054" y="-2.3291977">2</text>
+</g>
+<g id="TEXT_293" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0">
+<text x="12.272403" y="-3.2183729">1</text>
+</g>
+<g id="TEXT_294" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 18.314158 -14.467375)">
+<text x="1.9233915" y="-16.420766">1</text>
+</g>
+<g id="TEXT_295" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 18.714158 -14.067375)">
+<text x="2.3233915" y="-16.420766">2</text>
+</g>
+<g id="TEXT_296" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 19.767571 -13.150404)">
+<text x="3.3085835" y="-16.488987">1</text>
+</g>
+<g id="TEXT_297" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.188089 -12.805027)">
+<text x="3.6915307" y="-16.526558">4</text>
+</g>
+<g id="TEXT_298" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 20.580587 -12.391779)">
+<text x="4.0944041" y="-16.516182">3</text>
+</g>
+<g id="TEXT_299" style="font-family:Arial;font-size:0.121500000000;text-anchor:end;color:#000000;fill:currentColor;stroke-width:0" transform="matrix(6.1230318e-017 -1 1 6.1230318e-017 21.006758 -11.993406)">
+<text x="4.5066759" y="-16.530082">2</text>
+</g>
+</g>
+<g id="Layer_1_0" style="color:#000000;stroke-width:.0000000000001;stroke:currentColor;fill:none">
+<g id="Lwpline_195">
+<path d="M12.745981 -16.854019 L12.8 -16.8 L12.854019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_196">
+<path d="M12.145981 -16.854019 L12.2 -16.8 L12.254019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_197">
+<path d="M12.745981 -15.942881 L12.8 -15.888862 L12.854019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_198">
+<path d="M12.408043 -17.299949 A0.0420805 0.0420805 0 0 0 12.323882 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_199">
+<path d="M12.492204 -17.299949 A0.0420805 0.0420805 0 0 0 12.408043 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_200">
+<path d="M12.576365 -17.299949 A0.0420805 0.0420805 0 0 0 12.492204 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_201">
+<path d="M12.660525 -17.299949 A0.04208 0.04208 0 0 0 12.576365 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_202">
+<path d="M12.324056 -17.377054 L12.660699 -17.377054 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_203">
+<path d="M12.324056 -17.425202 L12.660699 -17.425202 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_204">
+<path d="M10.945981 -16.854019 L11 -16.8 L11.054019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_205">
+<path d="M10.345981 -16.854019 L10.4 -16.8 L10.454019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_206">
+<path d="M8.745981 -16.854019 L8.8 -16.8 L8.854019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_207">
+<path d="M10.945981 -15.942881 L11 -15.888862 L11.054019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_208">
+<path d="M8.745981 -15.942881 L8.8 -15.888862 L8.854019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_209">
+<path d="M8.323882 -17.299949 L8.345462 -17.340644 L8.387858 -17.259974 L8.429872 -17.340226 L8.471961 -17.259974 L8.493467 -17.299974 L8.515047 -17.34067 L8.557443 -17.26 L8.599457 -17.340251 L8.641545 -17.26 L8.663051 -17.3 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_210">
+<path d="M8.404648 -17.362365 L8.603865 -17.231739 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_4" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="8.42881 -17.367389 8.404648 -17.362365 8.360868 -17.391071 8.360868 -17.391071"></polygon>
+<polygon id="SOLID_5" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="8.409672 -17.338203 8.404648 -17.362365 8.360868 -17.391071 8.360868 -17.391071"></polygon>
+<g id="Lwpline_211">
+<path d="M8.145981 -16.854019 L8.2 -16.8 L8.254019 -16.854019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_212">
+<path d="M6.945981 -16.654019 L7 -16.6 L7.054019 -16.654019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_213">
+<path d="M6.945981 -16.73835 L7 -16.684331 L7.054019 -16.73835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_214">
+<path d="M6.345981 -16.654019 L6.4 -16.6 L6.454019 -16.654019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_215">
+<path d="M6.345981 -16.73835 L6.4 -16.684331 L6.454019 -16.73835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_216">
+<path d="M8.145981 -15.942881 L8.2 -15.888862 L8.254019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_217">
+<path d="M6.945981 -15.942881 L7 -15.888862 L7.054019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_218">
+<path d="M6.345981 -15.942881 L6.4 -15.888862 L6.454019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_219">
+<path d="M6.399949 -17.083357 A0.0420805 0.0420805 0 0 0 6.399949 -17.167518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_220">
+<path d="M6.399949 -16.999196 A0.0420805 0.0420805 0 0 0 6.399949 -17.083357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_221">
+<path d="M6.399949 -16.915035 A0.0420805 0.0420805 0 0 0 6.399949 -16.999196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_222">
+<path d="M6.399949 -16.830875 A0.04208 0.04208 0 0 0 6.399949 -16.915035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_223">
+<path d="M6.477054 -17.167344 L6.477054 -16.830701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_224">
+<path d="M6.525202 -17.167344 L6.525202 -16.830701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_225">
+<path d="M10.608043 -17.299949 A0.0420805 0.0420805 0 0 0 10.523882 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_226">
+<path d="M10.692204 -17.299949 A0.0420805 0.0420805 0 0 0 10.608043 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_227">
+<path d="M10.776365 -17.299949 A0.0420805 0.0420805 0 0 0 10.692204 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_228">
+<path d="M10.860525 -17.299949 A0.04208 0.04208 0 0 0 10.776365 -17.299949 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_229">
+<path d="M10.524056 -17.377054 L10.860699 -17.377054 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_230">
+<path d="M10.524056 -17.425202 L10.860699 -17.425202 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_231">
+<path d="M5.945981 -16.654019 L6 -16.6 L6.054019 -16.654019 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_232">
+<path d="M5.945981 -16.73835 L6 -16.684331 L6.054019 -16.73835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_233">
+<path d="M4.6672 -16.490028 L4.6336 -16.456428 L4.5664 -16.456428 L4.5328 -16.490028 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_234">
+<path d="M4.6672 -16.422828 L4.6336 -16.389228 L4.5664 -16.389228 L4.5328 -16.422828 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_235">
+<path d="M3.8672 -16.5008 L3.8336 -16.4672 L3.7664 -16.4672 L3.7328 -16.5008 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_236">
+<path d="M3.8672 -16.4336 L3.8336 -16.4 L3.7664 -16.4 L3.7328 -16.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_237">
+<path d="M4.2672 -16.490028 L4.2336 -16.456428 L4.1664 -16.456428 L4.1328 -16.490028 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_238">
+<path d="M4.2672 -16.422828 L4.2336 -16.389228 L4.1664 -16.389228 L4.1328 -16.422828 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_239">
+<path d="M5.945981 -15.942881 L6 -15.888862 L6.054019 -15.942881 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_240">
+<path d="M3.4672 -16.5008 L3.4336 -16.4672 L3.3664 -16.4672 L3.3328 -16.5008 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_241">
+<path d="M3.4672 -16.4336 L3.4336 -16.4 L3.3664 -16.4 L3.3328 -16.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_242">
+<path d="M5.999949 -17.083357 A0.0420805 0.0420805 0 0 0 5.999949 -17.167518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_243">
+<path d="M5.999949 -16.999196 A0.0420805 0.0420805 0 0 0 5.999949 -17.083357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_244">
+<path d="M5.999949 -16.915035 A0.0420805 0.0420805 0 0 0 5.999949 -16.999196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_245">
+<path d="M5.999949 -16.830875 A0.04208 0.04208 0 0 0 5.999949 -16.915035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_246">
+<path d="M6.077054 -17.167344 L6.077054 -16.830701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_247">
+<path d="M6.125202 -17.167344 L6.125202 -16.830701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_248">
+<path d="M12.399949 -2.883357 A0.0420805 0.0420805 0 0 0 12.399949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_249">
+<path d="M12.399949 -2.799196 A0.0420805 0.0420805 0 0 0 12.399949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_250">
+<path d="M12.399949 -2.715035 A0.0420805 0.0420805 0 0 0 12.399949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_251">
+<path d="M12.399949 -2.630875 A0.04208 0.04208 0 0 0 12.399949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_252">
+<path d="M12.477054 -2.967344 L12.477054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_253">
+<path d="M12.525202 -2.967344 L12.525202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_254">
+<path d="M11.799949 -2.883357 A0.0420805 0.0420805 0 0 0 11.799949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_255">
+<path d="M11.799949 -2.799196 A0.0420805 0.0420805 0 0 0 11.799949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_256">
+<path d="M11.799949 -2.715035 A0.0420805 0.0420805 0 0 0 11.799949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_257">
+<path d="M11.799949 -2.630875 A0.04208 0.04208 0 0 0 11.799949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_258">
+<path d="M11.877054 -2.967344 L11.877054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_259">
+<path d="M11.925202 -2.967344 L11.925202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_260">
+<path d="M12.786728 -2.299587 L12.834497 -2.350586 L12.834497 -2.752175 L12.885468 -2.8 L12.834497 -2.847825 L12.834497 -3.249414 L12.786728 -3.300413 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_261">
+<path d="M9.199949 -2.883357 A0.0420805 0.0420805 0 0 0 9.199949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_262">
+<path d="M9.199949 -2.799196 A0.0420805 0.0420805 0 0 0 9.199949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_263">
+<path d="M9.199949 -2.715035 A0.0420805 0.0420805 0 0 0 9.199949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_264">
+<path d="M9.199949 -2.630875 A0.04208 0.04208 0 0 0 9.199949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_265">
+<path d="M9.277054 -2.967344 L9.277054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_266">
+<path d="M9.325202 -2.967344 L9.325202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_267">
+<path d="M10.399949 -2.883357 A0.0420805 0.0420805 0 0 0 10.399949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_268">
+<path d="M10.399949 -2.799196 A0.0420805 0.0420805 0 0 0 10.399949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_269">
+<path d="M10.399949 -2.715035 A0.0420805 0.0420805 0 0 0 10.399949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_270">
+<path d="M10.399949 -2.630875 A0.04208 0.04208 0 0 0 10.399949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_271">
+<path d="M10.477054 -2.967344 L10.477054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_272">
+<path d="M10.525202 -2.967344 L10.525202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_273">
+<path d="M9.799949 -2.883357 A0.0420805 0.0420805 0 0 0 9.799949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_274">
+<path d="M9.799949 -2.799196 A0.0420805 0.0420805 0 0 0 9.799949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_275">
+<path d="M9.799949 -2.715035 A0.0420805 0.0420805 0 0 0 9.799949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_276">
+<path d="M9.799949 -2.630875 A0.04208 0.04208 0 0 0 9.799949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_277">
+<path d="M9.877054 -2.967344 L9.877054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_278">
+<path d="M9.925202 -2.967344 L9.925202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_279">
+<path d="M10.999949 -2.883357 A0.0420805 0.0420805 0 0 0 10.999949 -2.967518 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_280">
+<path d="M10.999949 -2.799196 A0.0420805 0.0420805 0 0 0 10.999949 -2.883357 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_281">
+<path d="M10.999949 -2.715035 A0.0420805 0.0420805 0 0 0 10.999949 -2.799196 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_282">
+<path d="M10.999949 -2.630875 A0.04208 0.04208 0 0 0 10.999949 -2.715035 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_283">
+<path d="M11.077054 -2.967344 L11.077054 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_284">
+<path d="M11.125202 -2.967344 L11.125202 -2.630701 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_285">
+<path d="M6.786361 -1.446642 A0.0420805 0.0420805 0 0 0 6.870522 -1.446642 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_286">
+<path d="M6.7022 -1.446642 A0.0420805 0.0420805 0 0 0 6.786361 -1.446642 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_287">
+<path d="M6.618039 -1.446642 A0.0420805 0.0420805 0 0 0 6.7022 -1.446642 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_288">
+<path d="M6.533879 -1.446642 A0.04208 0.04208 0 0 0 6.618039 -1.446642 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_289">
+<path d="M6.870348 -1.369537 L6.533705 -1.369537 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_290">
+<path d="M6.870348 -1.321389 L6.533705 -1.321389 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_291">
+<path d="M9.4250415 -3.1231909 L8.9738502 -3.1231909 L8.9738502 -2.4785985 L9.4250415 -2.4785985 L9.4250415 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_292">
+<path d="M9.2 -3.1131012 L9.1999494 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_293">
+<path d="M9.2 -2.6283485 L9.2 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_294">
+<path d="M10.625041 -3.1231909 L10.17385 -3.1231909 L10.17385 -2.4785985 L10.625041 -2.4785985 L10.625041 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_295">
+<path d="M10.4 -3.1131012 L10.399949 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_296">
+<path d="M10.4 -2.6283485 L10.4 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_297">
+<path d="M10.025041 -3.1231909 L9.5738502 -3.1231909 L9.5738502 -2.4785985 L10.025041 -2.4785985 L10.025041 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_298">
+<path d="M9.8 -3.1131012 L9.7999494 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_299">
+<path d="M9.8 -2.6283485 L9.8 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_300">
+<path d="M11.225041 -3.1231909 L10.77385 -3.1231909 L10.77385 -2.4785985 L11.225041 -2.4785985 L11.225041 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_301">
+<path d="M11 -3.1131012 L10.999949 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_302">
+<path d="M11 -2.6283485 L11 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_303">
+<path d="M12.625041 -3.1231909 L12.17385 -3.1231909 L12.17385 -2.4785985 L12.625041 -2.4785985 L12.625041 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_304">
+<path d="M12.4 -3.1131012 L12.399949 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_305">
+<path d="M12.4 -2.6283485 L12.4 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_306">
+<path d="M12.025041 -3.1231909 L11.57385 -3.1231909 L11.57385 -2.4785985 L12.025041 -2.4785985 L12.025041 -3.1231909 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_307">
+<path d="M11.8 -3.1131012 L11.799949 -2.9675178 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_308">
+<path d="M11.8 -2.6283485 L11.8 -2.4888622 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_309">
+<path d="M6.933955 -1.7677 L6.967555 -1.8013 L7.034755 -1.8013 L7.068355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_310">
+<path d="M6.333955 -1.7677 L6.367555 -1.8013 L6.434755 -1.8013 L6.468355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_311">
+<path d="M2.001155 -1.570927 L2.001155 -1.712438 L2.001155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_312">
+<path d="M2.401155 -1.570927 L2.401155 -1.712438 L2.401155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_313">
+<path d="M1.826196 -1.238116 L2.58301 -1.238116 L2.58301 -1.722702 L1.826196 -1.722702 L1.826196 -1.238116 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_314">
+<path d="M2.401155 -1.570927 L2.401155 -1.505556 L2.370756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_315">
+<path d="M2.031614 -1.505556 L2.001155 -1.505556 L2.001155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_316">
+<path d="M3.401155 -1.570927 L3.401155 -1.712438 L3.401155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_317">
+<path d="M3.801155 -1.570927 L3.801155 -1.712438 L3.801155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_318">
+<path d="M3.226196 -1.238116 L3.98301 -1.238116 L3.98301 -1.722702 L3.226196 -1.722702 L3.226196 -1.238116 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_319">
+<path d="M3.801155 -1.570927 L3.801155 -1.505556 L3.770756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_320">
+<path d="M3.431614 -1.505556 L3.401155 -1.505556 L3.401155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_321">
+<path d="M4.801155 -1.570927 L4.801155 -1.712438 L4.801155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_322">
+<path d="M5.201155 -1.570927 L5.201155 -1.712438 L5.201155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_323">
+<path d="M4.626196 -1.238116 L5.38301 -1.238116 L5.38301 -1.722702 L4.626196 -1.722702 L4.626196 -1.238116 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_324">
+<path d="M5.201155 -1.570927 L5.201155 -1.505556 L5.170756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_325">
+<path d="M4.831614 -1.505556 L4.801155 -1.505556 L4.801155 -1.570927 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_326">
+<path d="M5.133955 -1.7677 L5.167555 -1.8013 L5.234755 -1.8013 L5.268355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_327">
+<path d="M4.733955 -1.7677 L4.767555 -1.8013 L4.834755 -1.8013 L4.868355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_328">
+<path d="M5.086595 -1.505556 A0.0420805 0.0420805 0 0 0 5.170756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_329">
+<path d="M5.002434 -1.505556 A0.0420805 0.0420805 0 0 0 5.086595 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_330">
+<path d="M4.918273 -1.505556 A0.0420805 0.0420805 0 0 0 5.002434 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_331">
+<path d="M4.834113 -1.505556 A0.04208 0.04208 0 0 0 4.918273 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_332">
+<path d="M5.170582 -1.428451 L4.833939 -1.428451 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_333">
+<path d="M5.170582 -1.380303 L4.833939 -1.380303 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_334">
+<path d="M3.733955 -1.7677 L3.767555 -1.8013 L3.834755 -1.8013 L3.868355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_335">
+<path d="M3.333955 -1.7677 L3.367555 -1.8013 L3.434755 -1.8013 L3.468355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_336">
+<path d="M3.686595 -1.505556 A0.0420805 0.0420805 0 0 0 3.770756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_337">
+<path d="M3.602434 -1.505556 A0.0420805 0.0420805 0 0 0 3.686595 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_338">
+<path d="M3.518273 -1.505556 A0.0420805 0.0420805 0 0 0 3.602434 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_339">
+<path d="M3.434113 -1.505556 A0.04208 0.04208 0 0 0 3.518273 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_340">
+<path d="M3.770582 -1.428451 L3.433939 -1.428451 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_341">
+<path d="M3.770582 -1.380303 L3.433939 -1.380303 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_342">
+<path d="M2.333955 -1.7677 L2.367555 -1.8013 L2.434755 -1.8013 L2.468355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_343">
+<path d="M1.933955 -1.7677 L1.967555 -1.8013 L2.034755 -1.8013 L2.068355 -1.7677 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_344">
+<path d="M2.286595 -1.505556 A0.0420805 0.0420805 0 0 0 2.370756 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_345">
+<path d="M2.202434 -1.505556 A0.0420805 0.0420805 0 0 0 2.286595 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_346">
+<path d="M2.118273 -1.505556 A0.0420805 0.0420805 0 0 0 2.202434 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_347">
+<path d="M2.034113 -1.505556 A0.04208 0.04208 0 0 0 2.118273 -1.505556 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_348">
+<path d="M2.370582 -1.428451 L2.033939 -1.428451 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_349">
+<path d="M2.370582 -1.380303 L2.033939 -1.380303 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_350">
+<path d="M11.745981 -2.5428812 L11.8 -2.4888622 L11.854019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_351">
+<path d="M11.854019 -3.0590822 L11.8 -3.1131012 L11.745981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_352">
+<path d="M11.7328 -3.1664 L11.7664 -3.2 L11.8336 -3.2 L11.8672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_353">
+<path d="M12.345981 -2.5428812 L12.4 -2.4888622 L12.454019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_354">
+<path d="M12.454019 -3.0590822 L12.4 -3.1131012 L12.345981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_355">
+<path d="M12.3328 -3.1664 L12.3664 -3.2 L12.4336 -3.2 L12.4672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_356">
+<path d="M10.945981 -2.5428812 L11 -2.4888622 L11.054019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_357">
+<path d="M11.054019 -3.0590822 L11 -3.1131012 L10.945981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_358">
+<path d="M10.9328 -3.1664 L10.9664 -3.2 L11.0336 -3.2 L11.0672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_359">
+<path d="M9.745981 -2.5428812 L9.8 -2.4888622 L9.854019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_360">
+<path d="M9.854019 -3.0590822 L9.8 -3.1131012 L9.745981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_361">
+<path d="M9.7328 -3.1664 L9.7664 -3.2 L9.8336 -3.2 L9.8672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_362">
+<path d="M10.345981 -2.5428812 L10.4 -2.4888622 L10.454019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_363">
+<path d="M10.454019 -3.0590822 L10.4 -3.1131012 L10.345981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_364">
+<path d="M10.3328 -3.1664 L10.3664 -3.2 L10.4336 -3.2 L10.4672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_365">
+<path d="M9.145981 -2.5428812 L9.2 -2.4888622 L9.254019 -2.5428812 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_366">
+<path d="M9.254019 -3.0590822 L9.2 -3.1131012 L9.145981 -3.0590822 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_367">
+<path d="M9.1328 -3.1664 L9.1664 -3.2 L9.2336 -3.2 L9.2672 -3.1664 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_368">
+<path d="M6.455174 -1.658419 L6.401155 -1.712438 L6.347136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_369">
+<path d="M7.055174 -1.658419 L7.001155 -1.712438 L6.947136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_6" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="10.922045 -1.516187 10.865609 -1.483644 10.922009 -1.451039 10.922009 -1.451039"></polygon>
+<polygon id="SOLID_7" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="11.631327 -5.9674056 11.627405 -5.9023772 11.685683 -5.9314928 11.685683 -5.9314928"></polygon>
+<g id="Lwpline_370">
+<path d="M6.4672 -15.8336 L6.4336 -15.8 L6.3664 -15.8 L6.3328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_371">
+<path d="M7.0672 -15.8336 L7.0336 -15.8 L6.9664 -15.8 L6.9328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_372">
+<path d="M6.0672 -15.8336 L6.0336 -15.8 L5.9664 -15.8 L5.9328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_373">
+<path d="M8.2672 -15.8336 L8.2336 -15.8 L8.1664 -15.8 L8.1328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_374">
+<path d="M8.8672 -15.8336 L8.8336 -15.8 L8.7664 -15.8 L8.7328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_375">
+<path d="M12.8672 -15.8336 L12.8336 -15.8 L12.7664 -15.8 L12.7328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<g id="Lwpline_376">
+<path d="M11.0672 -15.8336 L11.0336 -15.8 L10.9664 -15.8 L10.9328 -15.8336 " style="color:#000000;stroke:currentColor;stroke-width:0.01008000000000;"></path>
+</g>
+<polygon id="SOLID_8" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="3.334852 -15.400036 3.399939 -15.287164 3.465148 -15.399964 3.465148 -15.399964"></polygon>
+<g id="Lwpline_377">
+<path d="M1.946084 -16.539827 L2.000103 -16.485808 L2.054122 -16.539827 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_378">
+<path d="M2.346084 -16.539827 L2.400103 -16.485808 L2.454122 -16.539827 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<polygon id="SOLID_9" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="3.734852 -15.400036 3.799939 -15.287164 3.865148 -15.399964 3.865148 -15.399964"></polygon>
+<polygon id="SOLID_10" style="color:#000000;stroke:currentColor;fill:currentColor;fill-rule:nonzero" points="6.4748548 -13.967807 6.5312908 -14.00035 6.4748908 -14.032955 6.4748908 -14.032955"></polygon>
+<g id="Lwpline_379">
+<path d="M8.145981 -16.93835 L8.2 -16.884331 L8.254019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_380">
+<path d="M8.145981 -17.014252 L8.2 -16.960233 L8.254019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_381">
+<path d="M8.745981 -16.93835 L8.8 -16.884331 L8.854019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_382">
+<path d="M8.745981 -17.014252 L8.8 -16.960233 L8.854019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_383">
+<path d="M10.345981 -16.93835 L10.4 -16.884331 L10.454019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_384">
+<path d="M10.345981 -17.014252 L10.4 -16.960233 L10.454019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_385">
+<path d="M10.945981 -16.93835 L11 -16.884331 L11.054019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_386">
+<path d="M10.945981 -17.014252 L11 -16.960233 L11.054019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_387">
+<path d="M12.145981 -17.014252 L12.2 -16.960233 L12.254019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_388">
+<path d="M12.145981 -16.93835 L12.2 -16.884331 L12.254019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_389">
+<path d="M12.745981 -17.014252 L12.8 -16.960233 L12.854019 -17.014252 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_390">
+<path d="M12.745981 -16.93835 L12.8 -16.884331 L12.854019 -16.93835 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_391">
+<path d="M2.055174 -1.658419 L2.001155 -1.712438 L1.947136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_392">
+<path d="M2.455174 -1.658419 L2.401155 -1.712438 L2.347136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_393">
+<path d="M3.455174 -1.658419 L3.401155 -1.712438 L3.347136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_394">
+<path d="M3.855174 -1.658419 L3.801155 -1.712438 L3.747136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_395">
+<path d="M4.855174 -1.658419 L4.801155 -1.712438 L4.747136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_396">
+<path d="M5.255174 -1.658419 L5.201155 -1.712438 L5.147136 -1.658419 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_397">
+<path d="M9.2336 -2.4 L9.2672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_398">
+<path d="M9.1664 -2.4 L9.2336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_399">
+<path d="M9.1328 -2.4336 L9.1664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_400">
+<path d="M10.4336 -2.4 L10.4672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_401">
+<path d="M10.3664 -2.4 L10.4336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_402">
+<path d="M10.3328 -2.4336 L10.3664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_403">
+<path d="M9.8336 -2.4 L9.8672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_404">
+<path d="M9.7664 -2.4 L9.8336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_405">
+<path d="M9.7328 -2.4336 L9.7664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_406">
+<path d="M11.0336 -2.4 L11.0672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_407">
+<path d="M10.9664 -2.4 L11.0336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_408">
+<path d="M10.9328 -2.4336 L10.9664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_409">
+<path d="M12.4336 -2.4 L12.4672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_410">
+<path d="M12.3664 -2.4 L12.4336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_411">
+<path d="M12.3328 -2.4336 L12.3664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_412">
+<path d="M11.8336 -2.4 L11.8672 -2.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_413">
+<path d="M11.7664 -2.4 L11.8336 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_414">
+<path d="M11.7328 -2.4336 L11.7664 -2.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_415">
+<path d="M2.0336 -16.4 L2.0672 -16.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_416">
+<path d="M1.9664 -16.4 L2.0336 -16.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_417">
+<path d="M1.9328 -16.4336 L1.9664 -16.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_418">
+<path d="M2.4336 -16.4 L2.4672 -16.4336 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_419">
+<path d="M2.3664 -16.4 L2.4336 -16.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+<g id="Lwpline_420">
+<path d="M2.3328 -16.4336 L2.3664 -16.4 " style="color:#000000;stroke:currentColor;stroke-width:0.01000000000000;"></path>
+</g>
+</g>
+</g>
+</svg>

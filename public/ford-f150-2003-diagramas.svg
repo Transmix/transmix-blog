@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset=".55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0c1a2e"/>
+    </linearGradient>
+    <radialGradient id="brillo" cx=".32" cy=".5" r=".55">
+      <stop offset="0" stop-color="#33ccff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#33ccff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="modulo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#fondo)"/>
+  <rect width="1200" height="800" fill="url(#rejilla)"/>
+  <rect width="1200" height="800" fill="url(#brillo)"/>
+
+  <!-- Encabezado -->
+  <text x="70" y="110" font-family="Segoe UI, system-ui, sans-serif" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-1">Ford F-150 2003</text>
+  <text x="70" y="160" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="600" fill="#33ccff">Diagramas eléctricos · PCM y transmisión</text>
+
+  <!-- Etiquetas -->
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
+    <rect x="70" y="200" width="170" height="44" rx="22" fill="#7c3aed" fill-opacity=".18" stroke="#7c3aed" stroke-opacity=".7"/>
+    <text x="155" y="229" text-anchor="middle" fill="#c4b5fd">Solenoides</text>
+    <rect x="254" y="200" width="150" height="44" rx="22" fill="#0ea5e9" fill-opacity=".15" stroke="#0ea5e9" stroke-opacity=".7"/>
+    <text x="329" y="229" text-anchor="middle" fill="#7dd3fc">Sensores</text>
+    <rect x="418" y="200" width="190" height="44" rx="22" fill="#22c55e" fill-opacity=".14" stroke="#22c55e" stroke-opacity=".6"/>
+    <text x="513" y="229" text-anchor="middle" fill="#86efac">Alimentación</text>
+  </g>
+
+  <!-- Piso -->
+  <ellipse cx="430" cy="597" rx="360" ry="16" fill="#000" opacity=".45"/>
+  <line x1="50" y1="595" x2="800" y2="595" stroke="#33ccff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Pickup (vista lateral) -->
+  <g>
+    <path d="M90 540 L90 418 Q90 405 104 405 L405 405 L418 322 Q423 298 450 298 L545 298 Q566 298 580 318 L628 392 L742 408 Q776 414 778 452 L778 540 Z" fill="url(#carro)"/>
+    <!-- Caja -->
+    <path d="M100 418 L398 418" stroke="#e2e8f0" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M405 405 L405 540" stroke="#1e293b" stroke-width="5" opacity=".7"/>
+    <!-- Ventanas -->
+    <path d="M430 392 L438 330 Q441 316 456 316 L498 316 L498 392 Z" fill="url(#vidrio)"/>
+    <path d="M512 316 L540 316 Q556 316 566 330 L604 392 L512 392 Z" fill="url(#vidrio)"/>
+    <!-- Puerta y manija -->
+    <path d="M610 400 L610 535" stroke="#1e293b" stroke-width="4" opacity=".6"/>
+    <rect x="520" y="420" width="44" height="10" rx="5" fill="#1e293b" opacity=".75"/>
+    <!-- Espejo -->
+    <rect x="596" y="372" width="22" height="18" rx="4" fill="#334155"/>
+    <!-- Franja -->
+    <path d="M95 470 L775 470" stroke="#33ccff" stroke-opacity=".55" stroke-width="5"/>
+    <!-- Faro y calavera -->
+    <rect x="752" y="422" width="24" height="26" rx="6" fill="#fef9c3"/>
+    <rect x="90" y="425" width="14" height="40" rx="5" fill="#ef4444"/>
+    <!-- Defensas -->
+    <rect x="76" y="526" width="60" height="18" rx="6" fill="#cbd5e1"/>
+    <rect x="740" y="526" width="56" height="18" rx="6" fill="#cbd5e1"/>
+  </g>
+
+  <!-- Ruedas -->
+  <g>
+    <circle cx="245" cy="540" r="66" fill="#0b1020"/>
+    <circle cx="245" cy="540" r="54" fill="#1f2937" stroke="#374151" stroke-width="7"/>
+    <circle cx="245" cy="540" r="30" fill="#cbd5e1"/>
+    <circle cx="245" cy="540" r="10" fill="#475569"/>
+    <circle cx="655" cy="540" r="66" fill="#0b1020"/>
+    <circle cx="655" cy="540" r="54" fill="#1f2937" stroke="#374151" stroke-width="7"/>
+    <circle cx="655" cy="540" r="30" fill="#cbd5e1"/>
+    <circle cx="655" cy="540" r="10" fill="#475569"/>
+  </g>
+
+  <!-- Conexión del vehículo a la PCM -->
+  <path d="M690 440 C760 440 770 330 830 330" fill="none" stroke="#33ccff" stroke-width="3" stroke-dasharray="8 8" opacity=".7"/>
+  <circle cx="690" cy="440" r="7" fill="#33ccff"/>
+
+  <!-- PCM -->
+  <g>
+    <rect x="830" y="250" width="120" height="320" rx="14" fill="url(#modulo)" stroke="#7c3aed" stroke-width="3"/>
+    <text x="890" y="292" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="800" fill="#ffffff">PCM</text>
+    <rect x="848" y="308" width="84" height="4" rx="2" fill="#7c3aed"/>
+    <!-- Pines -->
+    <g fill="#facc15">
+      <rect x="944" y="300" width="14" height="10" rx="2"/>
+      <rect x="944" y="350" width="14" height="10" rx="2"/>
+      <rect x="944" y="400" width="14" height="10" rx="2"/>
+      <rect x="944" y="450" width="14" height="10" rx="2"/>
+      <rect x="944" y="500" width="14" height="10" rx="2"/>
+      <rect x="944" y="550" width="14" height="10" rx="2"/>
+    </g>
+    <!-- Detalle de circuito -->
+    <g stroke="#a78bfa" stroke-opacity=".5" stroke-width="2" fill="none">
+      <path d="M852 340 H900 V380 H925"/>
+      <path d="M852 420 H880 V470 H925"/>
+      <path d="M852 510 H910 V540"/>
+    </g>
+    <g fill="#a78bfa" fill-opacity=".7">
+      <circle cx="925" cy="380" r="4"/><circle cx="925" cy="470" r="4"/><circle cx="910" cy="540" r="4"/>
+    </g>
+  </g>
+
+  <!-- Cables a circuitos de la transmisión -->
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M958 305 H995" stroke="#a78bfa"/>
+    <path d="M958 355 H995" stroke="#a78bfa"/>
+    <path d="M958 405 H995" stroke="#a78bfa"/>
+    <path d="M958 455 H995" stroke="#38bdf8"/>
+    <path d="M958 505 H995" stroke="#38bdf8"/>
+    <path d="M958 555 H995" stroke="#38bdf8"/>
+  </g>
+  <g font-family="Consolas, ui-monospace, monospace" font-size="19" font-weight="700">
+    <rect x="995" y="287" width="160" height="36" rx="8" fill="#7c3aed" fill-opacity=".25" stroke="#7c3aed"/>
+    <text x="1075" y="311" text-anchor="middle" fill="#c4b5fd">SHIFT SOL A</text>
+    <rect x="995" y="337" width="160" height="36" rx="8" fill="#7c3aed" fill-opacity=".25" stroke="#7c3aed"/>
+    <text x="1075" y="361" text-anchor="middle" fill="#c4b5fd">SHIFT SOL B</text>
+    <rect x="995" y="387" width="160" height="36" rx="8" fill="#7c3aed" fill-opacity=".25" stroke="#7c3aed"/>
+    <text x="1075" y="411" text-anchor="middle" fill="#c4b5fd">EPC SOL</text>
+    <rect x="995" y="437" width="160" height="36" rx="8" fill="#0ea5e9" fill-opacity=".2" stroke="#0ea5e9"/>
+    <text x="1075" y="461" text-anchor="middle" fill="#7dd3fc">TFT</text>
+    <rect x="995" y="487" width="160" height="36" rx="8" fill="#0ea5e9" fill-opacity=".2" stroke="#0ea5e9"/>
+    <text x="1075" y="511" text-anchor="middle" fill="#7dd3fc">OSS</text>
+    <rect x="995" y="537" width="160" height="36" rx="8" fill="#0ea5e9" fill-opacity=".2" stroke="#0ea5e9"/>
+    <text x="1075" y="561" text-anchor="middle" fill="#7dd3fc">TR1 TR2 TR4</text>
+  </g>
+
+  <!-- Alimentaciones y tierras -->
+  <g font-family="Consolas, ui-monospace, monospace" font-size="22" font-weight="700">
+    <rect x="70" y="660" width="1060" height="90" rx="18" fill="#000" fill-opacity=".35" stroke="#ffffff" stroke-opacity=".1"/>
+    <text x="100" y="700" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600" fill="#9ca3af" letter-spacing="2">ALIMENTACIÓN Y TIERRAS</text>
+
+    <rect x="100" y="710" width="100" height="30" rx="8" fill="#22c55e" fill-opacity=".18" stroke="#22c55e"/>
+    <text x="150" y="732" text-anchor="middle" fill="#86efac">VPWR</text>
+    <rect x="215" y="710" width="130" height="30" rx="8" fill="#22c55e" fill-opacity=".18" stroke="#22c55e"/>
+    <text x="280" y="732" text-anchor="middle" fill="#86efac">5V REF</text>
+    <rect x="360" y="710" width="140" height="30" rx="8" fill="#64748b" fill-opacity=".25" stroke="#94a3b8"/>
+    <text x="430" y="732" text-anchor="middle" fill="#e2e8f0">PWR GND</text>
+    <rect x="515" y="710" width="150" height="30" rx="8" fill="#64748b" fill-opacity=".25" stroke="#94a3b8"/>
+    <text x="590" y="732" text-anchor="middle" fill="#e2e8f0">CASE GND</text>
+    <rect x="680" y="710" width="90" height="30" rx="8" fill="#f59e0b" fill-opacity=".18" stroke="#f59e0b"/>
+    <text x="725" y="732" text-anchor="middle" fill="#fcd34d">DLC</text>
+
+    <text x="1100" y="733" text-anchor="end" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff">Transmix<tspan fill="#33ccff">.</tspan></text>
+  </g>
+</svg>

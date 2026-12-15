@@ -1,0 +1,242 @@
+---
+// Encabezado visual de la página Nosotros: ilustración original + carruseles.
+
+// Engrane generado (sin imágenes externas)
+function gearPath(cx: number, cy: number, rOut: number, rIn: number, teeth: number) {
+  const pts: string[] = [];
+  const step = (Math.PI * 2) / teeth;
+  for (let i = 0; i < teeth; i++) {
+    const a = i * step;
+    const angs = [a, a + step * 0.15, a + step * 0.45, a + step * 0.6];
+    const rads = [rIn, rOut, rOut, rIn];
+    angs.forEach((ang, k) =>
+      pts.push(`${(cx + rads[k] * Math.cos(ang)).toFixed(1)},${(cy + rads[k] * Math.sin(ang)).toFixed(1)}`)
+    );
+  }
+  return `M${pts.join('L')}Z`;
+}
+const gearGrande = gearPath(200, 200, 150, 132, 28);
+const gearChico = gearPath(330, 330, 62, 50, 14);
+
+const marcas = [
+  'Volkswagen', 'Audi', 'Nissan', 'Mazda', 'Chevrolet', 'Ford', 'Honda', 'Jeep',
+  'Dodge', 'Chrysler', 'BMW', 'Mercedes-Benz', 'Toyota', 'Infiniti', 'Hummer', 'Seat',
+];
+const transmisiones = [
+  '09G', '02E DSG', '0AM DSG', '0B5 S tronic', '6L80E', '6L50', '6T31', '4L65E',
+  '42RLE', 'CD4E', 'JF015 CVT', 'JF011 CVT', 'JF414', 'TF-81', 'FW6A', 'EPS / EHPS',
+];
+const casos = [
+  { img: '/passat.png', titulo: 'Passat 2014', detalle: 'Patina en 3ra · Freno B2', slug: 'passat-2014' },
+  { img: '/audi-a3-2015.png', titulo: 'Audi A3 2015', detalle: 'DSG 0AM · Códigos de falla', slug: 'audi-2015-codigos-falla-transmision' },
+  { img: '/kicks.png', titulo: 'Nissan Kicks 2015', detalle: 'CVT sin Drive', slug: 'nissan-kikcs-2015' },
+  { img: '/mazda-cx-3-2017.png', titulo: 'Mazda CX-3 2017', detalle: 'Patina 1ra, 3ra y 5ta', slug: 'mazda-cx-3-2017' },
+  { img: '/vento-2015.jpg', titulo: 'Vento 2015', detalle: '09G se neutraliza en frío', slug: 'vento-2015-09g' },
+  { img: '/2007-nissan-murano-se-awd-suv-angular-front.png', titulo: 'Murano 2007', detalle: 'No aplica 1ra', slug: 'murano-2007' },
+  { img: '/foto-polo-2017.png', titulo: 'Polo 2017', detalle: '0AM · P177C00 · Fuga', slug: 'polo-2017-0am-fuga-p177c00' },
+  { img: '/Honda-Accord-2005.png', titulo: 'Accord 2005', detalle: 'Transmisión automática', slug: 'honda-accord-2005' },
+];
+---
+
+<section class="hero">
+  <div class="hero-texto">
+    <span class="pill">Tecnología · Software · Contenido técnico</span>
+    <h1 class="hero-titulo">
+      Transmix<span class="punto">.</span>
+    </h1>
+    <p class="hero-sub">
+      Diagnóstico, reparación y documentación de <strong>transmisiones automáticas</strong>,
+      <strong>direcciones hidráulicas</strong>, <strong>bombas EPS</strong> y
+      <strong>direcciones eléctricas</strong>, con herramientas web hechas a la medida del taller.
+    </p>
+    <div class="stats">
+      <div><b>{marcas.length}+</b><span>marcas</span></div>
+      <div><b>{transmisiones.length}+</b><span>transmisiones</span></div>
+      <div><b>100%</b><span>casos reales</span></div>
+    </div>
+  </div>
+
+  <svg class="hero-ilustracion" viewBox="0 0 420 420" role="img" aria-label="Engrane de transmisión, volante de dirección y código">
+    <defs>
+      <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#7c3aed" />
+        <stop offset="1" stop-color="#2563eb" />
+      </linearGradient>
+      <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#33ccff" />
+        <stop offset="1" stop-color="#0ea5e9" />
+      </linearGradient>
+      <radialGradient id="gGlow">
+        <stop offset="0" stop-color="#33ccff" stop-opacity=".35" />
+        <stop offset="1" stop-color="#33ccff" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+
+    <circle cx="200" cy="200" r="200" fill="url(#gGlow)" />
+
+    <!-- Engrane grande (transmisión) -->
+    <g class="gira">
+      <path d={gearGrande} fill="url(#gMetal)" />
+      <circle cx="200" cy="200" r="112" fill="#1a1a1a" />
+      <!-- Tren planetario -->
+      <circle cx="200" cy="200" r="104" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="6 6" />
+      {[0, 120, 240].map((a) => (
+        <circle cx={200 + 62 * Math.cos((a * Math.PI) / 180)} cy={200 + 62 * Math.sin((a * Math.PI) / 180)} r="26"
+                fill="#262046" stroke="#7c3aed" stroke-width="3" />
+      ))}
+    </g>
+
+    <!-- Volante (dirección) al centro -->
+    <g>
+      <circle cx="200" cy="200" r="34" fill="none" stroke="url(#gCyan)" stroke-width="7" />
+      <circle cx="200" cy="200" r="9" fill="url(#gCyan)" />
+      <path d="M200 209 V232 M191 197 L169 190 M209 197 L231 190" stroke="url(#gCyan)" stroke-width="6" stroke-linecap="round" />
+    </g>
+
+    <!-- Engrane chico (bomba) -->
+    <g class="gira-inv">
+      <path d={gearChico} fill="url(#gCyan)" />
+      <circle cx="330" cy="330" r="34" fill="#1a1a1a" />
+      <circle cx="330" cy="330" r="10" fill="url(#gCyan)" />
+    </g>
+
+    <!-- Etiqueta de código (software) -->
+    <g transform="translate(18 300)">
+      <rect width="126" height="58" rx="14" fill="#111827" stroke="#33ccff" stroke-opacity=".6" />
+      <text x="63" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="24" font-weight="700" fill="#33ccff">&lt;/&gt;</text>
+    </g>
+    <!-- Etiqueta DTC -->
+    <g transform="translate(270 40)">
+      <rect width="120" height="44" rx="12" fill="#111827" stroke="#7c3aed" stroke-opacity=".8" />
+      <text x="60" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" font-weight="700" fill="#c4b5fd">P0731</text>
+    </g>
+  </svg>
+</section>
+
+<!-- Marcas -->
+<div class="marquee" aria-label="Marcas de vehículos">
+  <div class="marquee-pista">
+    {[...marcas, ...marcas].map((m) => <span class="chip">{m}</span>)}
+  </div>
+</div>
+<!-- Transmisiones -->
+<div class="marquee" aria-label="Transmisiones y sistemas">
+  <div class="marquee-pista reversa">
+    {[...transmisiones, ...transmisiones].map((t) => <span class="chip chip-codigo">{t}</span>)}
+  </div>
+</div>
+
+<!-- Slide de casos reales -->
+<h2 class="mt-12">Casos reales del taller</h2>
+<div class="marquee slide mt-4 mb-12">
+  <div class="marquee-pista lenta">
+    {[...casos, ...casos].map((c) => (
+      <a href={`/blog/${c.slug}`} class="caso">
+        <img src={c.img} alt={c.titulo} loading="lazy" />
+        <div class="caso-info">
+          <strong>{c.titulo}</strong>
+          <span>{c.detalle}</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</div>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(51, 204, 255, .15), transparent 45%),
+      linear-gradient(135deg, rgba(124, 58, 237, .35), rgba(37, 99, 235, .2) 60%, rgba(26, 26, 26, .2));
+    border: 1px solid rgba(255, 255, 255, .1);
+    margin-bottom: 1.5rem;
+  }
+  .pill {
+    display: inline-block;
+    padding: .35rem .9rem;
+    border-radius: 999px;
+    font-size: .85rem;
+    background: rgba(51, 204, 255, .12);
+    color: #7dd3fc;
+    border: 1px solid rgba(51, 204, 255, .35);
+  }
+  .hero-titulo { font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 800; line-height: 1; margin: 1rem 0; letter-spacing: -.03em; }
+  .punto { color: #33ccff; }
+  .hero-sub { font-size: 1.15rem; line-height: 1.7; color: #d1d5db; max-width: 36rem; }
+  .hero-sub strong { color: #fff; }
+  .stats { display: flex; gap: 2rem; margin-top: 1.75rem; flex-wrap: wrap; }
+  .stats div { display: flex; flex-direction: column; }
+  .stats b { font-size: 2rem; color: #33ccff; line-height: 1; }
+  .stats span { font-size: .85rem; color: #9ca3af; text-transform: uppercase; letter-spacing: .08em; margin-top: .3rem; }
+  .hero-ilustracion { width: 100%; max-width: 420px; justify-self: center; }
+
+  .gira { transform-origin: 200px 200px; animation: girar 30s linear infinite; }
+  .gira-inv { transform-origin: 330px 330px; animation: girar 13s linear infinite reverse; }
+  @keyframes girar { to { transform: rotate(360deg); } }
+
+  .marquee {
+    overflow: hidden;
+    padding: .5rem 0;
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+  .marquee-pista { display: flex; gap: 1rem; width: max-content; animation: desplazar 40s linear infinite; }
+  .marquee-pista.reversa { animation-direction: reverse; animation-duration: 45s; }
+  .marquee-pista.lenta { animation-duration: 60s; gap: 1.5rem; }
+  .marquee:hover .marquee-pista { animation-play-state: paused; }
+  @keyframes desplazar { to { transform: translateX(-50%); } }
+
+  .chip {
+    white-space: nowrap;
+    padding: .6rem 1.4rem;
+    border-radius: .75rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .12);
+    color: #e5e7eb;
+  }
+  .chip-codigo {
+    font-family: ui-monospace, monospace;
+    text-transform: none;
+    color: #c4b5fd;
+    border-color: rgba(124, 58, 237, .45);
+    background: rgba(124, 58, 237, .12);
+  }
+
+  .caso {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    flex-shrink: 0;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(255, 255, 255, .12);
+    transition: transform .3s;
+  }
+  .caso:hover { transform: translateY(-6px); }
+  .caso img { width: 100%; height: 100%; object-fit: contain; padding: .75rem .75rem 3.5rem; }
+  .caso-info {
+    position: absolute; inset: auto 0 0 0;
+    padding: .6rem 1rem;
+    background: linear-gradient(90deg, #4c1d95, #1d4ed8);
+    display: flex; flex-direction: column;
+  }
+  .caso-info strong { color: #fff; }
+  .caso-info span { color: #bae6fd; font-size: .85rem; }
+
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding: 1.5rem; }
+    .hero-ilustracion { max-width: 280px; order: -1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gira, .gira-inv, .marquee-pista { animation: none; }
+  }
+</style>

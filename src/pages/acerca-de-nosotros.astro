@@ -1,0 +1,265 @@
+---
+import Layout from '../layouts/Layout.astro';
+import NosotrosHero from '../components/NosotrosHero.astro';
+
+const especialidades = [
+  {
+    titulo: 'Transmisiones automáticas',
+    texto:
+      'Convencionales, CVT y de doble embrague (DSG): 09G, 02E, 0AM, 0B5, 6L80E, 6T31, JF015, TF-81, FW6A, 42RLE, 4L65E, CD4E y más. Diagnóstico de patinados, golpes en los cambios, falta de Drive o Reversa, y fallas de mecatrónica y de solenoides.',
+  },
+  {
+    titulo: 'Direcciones hidráulicas',
+    texto:
+      'Revisión de cremalleras, mangueras y fugas; diagnóstico de dirección dura, ruidos y pérdida de asistencia.',
+  },
+  {
+    titulo: 'Bombas de dirección y EPS',
+    texto:
+      'Bombas hidráulicas convencionales y bombas electrohidráulicas (EHPS), como las que presentan el código C1099 por falla del motor de la bomba.',
+  },
+  {
+    titulo: 'Direcciones eléctricas',
+    texto:
+      'Sistemas de asistencia eléctrica (EPS): módulos, sensores de torque, comunicación con la red del vehículo y códigos de falla.',
+  },
+  {
+    titulo: 'Diagnóstico electrónico',
+    texto:
+      'Lectura e interpretación de códigos de falla (DTC) de transmisión y motor, pruebas de sensores y solenoides, y revisión de fugas y niveles de aceite.',
+  },
+];
+
+const servicios = [
+  {
+    titulo: 'Desarrollo web y software',
+    texto:
+      'Sitios rápidos y modernos con Astro y Tailwind, aplicaciones y sistemas a la medida con PHP y Laravel, y software de alto rendimiento con Rust. También documentación técnica con Starlight, blogs, catálogos y tiendas en línea para refaccionarias y talleres.',
+    tags: ['Astro', 'Tailwind', 'PHP', 'Laravel', 'Rust', 'Starlight'],
+  },
+  {
+    titulo: 'Sistemas para talleres',
+    texto:
+      'Historial interno de trabajos organizado por marca, modelo, año y código de falla, con buscador y una plantilla para documentar cada caso de manera uniforme.',
+    tags: ['Historial', 'Buscador', 'Plantillas'],
+  },
+  {
+    titulo: 'Contenido técnico',
+    texto:
+      'Casos reales documentados con síntomas, códigos de falla, hallazgos, refacciones usadas y la solución aplicada, acompañados de fotos del desarmado.',
+    tags: ['Casos reales', 'DTC', 'Diagramas'],
+  },
+];
+// ── Datos de contacto: llena los valores vacíos ──────────────────────────
+// WhatsApp: solo dígitos con código de país, sin "+" ni espacios (México: 52 + 10 dígitos).
+const whatsappNumero = '529982144516'; // 52 (México) + 998 214 4516
+const whatsappMensaje = 'Hola Transmix, vi su sitio y quiero información sobre';
+const email = 'richard.transmix@gmail.com';
+
+const redes = [
+  { nombre: 'GitHub', url: 'https://github.com/Transmix/Transmix', color: 'bg-[#24292f] border border-white/20',
+    icon: 'M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3' },
+  { nombre: 'Facebook', url: '', color: 'bg-[#1877f2]',
+    icon: 'M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z' },
+  { nombre: 'Instagram', url: '', color: 'bg-gradient-to-tr from-[#f58529] via-[#dd2a7b] to-[#8134af]',
+    icon: 'M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z' },
+  { nombre: 'YouTube', url: '', color: 'bg-[#ff0000]',
+    icon: 'M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z' },
+  { nombre: 'TikTok', url: '', color: 'bg-black border border-white/20',
+    icon: 'M12.5 0h4a5.6 5.6 0 0 0 5 5v4a9.4 9.4 0 0 1-5-1.5v7.2A7.3 7.3 0 1 1 9.3 7.5v4.1a3.3 3.3 0 1 0 3.2 3.3V0z' },
+].filter((r) => r.url);
+
+const whatsappUrl = whatsappNumero
+  ? `https://wa.me/${whatsappNumero}?text=${encodeURIComponent(whatsappMensaje)}`
+  : '';
+const whatsappIcon =
+  'M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 20.5 3.5z';
+---
+
+<Layout title="Nosotros | Transmix">
+  <div class="max-w-6xl mx-auto">
+    <NosotrosHero />
+  </div>
+
+  <section class="max-w-5xl mx-auto">
+    <h2 class="font-bold mb-4">¿Qué es Transmix?</h2>
+
+    <p class="text-lg leading-relaxed mb-4">
+      <strong>Transmix</strong> es una empresa de tecnologías web, desarrollo de software y
+      creación de contenido técnico especializada en el sector automotriz. Nos enfocamos en
+      <strong>transmisiones automáticas, direcciones hidráulicas, bombas de dirección y EPS
+      (dirección electrohidráulica y eléctrica)</strong>.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4">
+      Unimos dos áreas: la experiencia práctica en el taller y el desarrollo de herramientas
+      digitales. Cada vehículo que llega con una falla se convierte en un caso documentado,
+      con sus síntomas, códigos de falla, el diagnóstico, las piezas dañadas y la reparación.
+      Así, esa experiencia sirve como referencia para técnicos, talleres y dueños de vehículos.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-10">
+      Este blog es el <strong>Historial Transmix</strong>, donde publicamos casos reales de
+      marcas como Volkswagen, Audi, Nissan, Mazda, Chevrolet, Ford, Honda, Jeep y más.
+    </p>
+
+    <h2>Especialidad técnica</h2>
+    <div class="grid gap-8 md:grid-cols-2 mt-6 mb-16">
+      {especialidades.map((e) => (
+        <div class="bento-item tarjeta">
+          <h4>{e.titulo}</h4>
+          <p>{e.texto}</p>
+        </div>
+      ))}
+    </div>
+
+    <h2>Tecnología y contenido</h2>
+    <div class="grid gap-8 md:grid-cols-3 mt-6 mb-16">
+      {servicios.map((s) => (
+        <div class="bento-item tarjeta">
+          <h4>{s.titulo}</h4>
+          <p>{s.texto}</p>
+          <div class="tags">
+            {s.tags.map((t) => <span>{t}</span>)}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <h2>Nuestra misión</h2>
+    <p class="text-lg leading-relaxed mt-4 mb-4">
+      Convertir la experiencia del taller en conocimiento técnico ordenado, accesible y fácil
+      de consultar, y crear herramientas digitales que ayuden a diagnosticar más rápido y
+      reparar con mayor certeza.
+    </p>
+
+    <h2>Nuestra visión</h2>
+    <p class="text-lg leading-relaxed mt-4 mb-10">
+      Ser un referente en contenido técnico de transmisiones automáticas y sistemas de
+      dirección en español, con plataformas web que conecten a técnicos, talleres y clientes.
+    </p>
+
+    <div class="contacto">
+      <h2>Contacto</h2>
+      <p class="contacto-sub">
+        ¿Tienes una falla en tu transmisión o en la dirección, o necesitas un sitio web o un
+        sistema para tu taller? Escríbenos.
+      </p>
+
+      <div class="contacto-grid">
+        {whatsappUrl && (
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="contacto-item">
+            <span class="contacto-icono bg-[#25d366]">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d={whatsappIcon} /></svg>
+            </span>
+            <span class="contacto-texto">
+              <strong>WhatsApp</strong>
+              <small>998 214 4516</small>
+            </span>
+          </a>
+        )}
+        {redes.map((r) => (
+          <a href={r.url} target="_blank" rel="noopener noreferrer" class="contacto-item">
+            <span class={`contacto-icono ${r.color}`}>
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d={r.icon} /></svg>
+            </span>
+            <span class="contacto-texto">
+              <strong>{r.nombre}</strong>
+              <small>{r.url.replace(/^https?:\/\/(www\.)?/, '')}</small>
+            </span>
+          </a>
+        ))}
+        <a href={`mailto:${email}`} class="contacto-item">
+          <span class="contacto-icono bg-indigo-600">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 6-10 7L2 6" /></svg>
+          </span>
+          <span class="contacto-texto">
+            <strong>Correo</strong>
+            <small>{email}</small>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    {whatsappUrl && (
+      <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp"
+         class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d={whatsappIcon} /></svg>
+      </a>
+    )}
+
+    <a href="/" class="inline-block px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white">
+      Ver casos del historial
+    </a>
+  </section>
+</Layout>
+
+<style>
+  /* Tarjetas con más aire */
+  .tarjeta {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: .9rem;
+    border-top: 3px solid rgba(51, 204, 255, .55);
+  }
+  .tarjeta h4 { margin: 0; padding: 0; font-size: 1.3rem; font-weight: 700; }
+  .tarjeta p { margin: 0; line-height: 1.75; color: #d1d5db; }
+  .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .75rem; }
+  .tags span {
+    font-size: .8rem;
+    padding: .3rem .75rem;
+    border-radius: 999px;
+    background: rgba(124, 58, 237, .18);
+    border: 1px solid rgba(124, 58, 237, .45);
+    color: #c4b5fd;
+  }
+
+  /* Contacto */
+  .contacto {
+    margin: 3rem 0 3rem;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(135deg, rgba(124, 58, 237, .18), rgba(37, 99, 235, .1));
+    border: 1px solid rgba(255, 255, 255, .1);
+  }
+  .contacto-sub { font-size: 1.1rem; line-height: 1.7; color: #d1d5db; margin: .75rem 0 2rem; }
+  .contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+  }
+  .contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .1);
+    transition: transform .25s, background .25s, border-color .25s;
+  }
+  .contacto-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, .09);
+    border-color: rgba(51, 204, 255, .5);
+  }
+  .contacto-icono {
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    border-radius: .85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+  .contacto-texto { display: flex; flex-direction: column; min-width: 0; }
+  .contacto-texto strong { font-size: 1.05rem; color: #fff; }
+  .contacto-texto small { font-size: .85rem; color: #9ca3af; overflow-wrap: anywhere; }
+
+  @media (max-width: 640px) {
+    .tarjeta { padding: 1.5rem; }
+    .contacto { padding: 1.5rem; }
+  }
+</style>

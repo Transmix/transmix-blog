@@ -1,8 +1,8 @@
 ---
-title: "Beatle 2013 Transmision 02E"
+title: "Beatle 2013 Transmision DSG"
 description: "Transmision pierde traccion patina y golpea al poner drive una vez que aplica la velocidad"
 category: "Transmision no avanza"
-image: "##" 
+image: "/beetle-2013-dsg.svg"
 pubDate: 2025-10-08
 ---
 

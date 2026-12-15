@@ -1,0 +1,86 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  slug: string;
+  pubDate: Date;
+  category: string;
+  marca: string;
+}
+const { title, description, image, slug, pubDate, category, marca } = Astro.props;
+const fecha = pubDate.toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+---
+
+<a href={`/blog/${slug}`} class="caso-card" data-marca={marca}>
+  <div class="caso-img">
+    {image && image.startsWith('/') ? (
+      <img src={image} alt={title} loading="lazy" class:list={{ ilustracion: image.endsWith('.svg') }} />
+    ) : (
+      <div class="caso-sin-img">{marca}</div>
+    )}
+    <span class="caso-marca">{marca}</span>
+  </div>
+  <div class="caso-cuerpo">
+    <span class="caso-categoria">{category.trim()}</span>
+    <h3 class="caso-titulo">{title.trim()}</h3>
+    <p class="caso-desc">{description}</p>
+    <div class="caso-pie">
+      <time datetime={pubDate.toISOString()}>{fecha}</time>
+      <span class="caso-ver">Ver caso →</span>
+    </div>
+  </div>
+</a>
+
+<style>
+  .caso-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .1);
+    color: inherit;
+    text-decoration: none;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+  }
+  .caso-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(51, 204, 255, .55);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .35);
+  }
+  .caso-card[hidden] { display: none; }
+
+  .caso-img { position: relative; height: 170px; background: #fff; overflow: hidden; }
+  .caso-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .caso-card:hover .caso-img img { transform: scale(1.05); }
+  /* Ilustraciones SVG: se muestran completas, sin recorte */
+  .caso-img:has(.ilustracion) { background: #111827; }
+  .caso-img img.ilustracion { object-fit: contain; }
+  .caso-img:has(.ilustracion) .caso-marca { top: auto; bottom: .6rem; left: auto; right: .6rem; }
+  .caso-sin-img {
+    height: 100%; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #4c1d95, #1d4ed8); font-size: 1.5rem; font-weight: 800; color: #fff;
+  }
+  .caso-marca {
+    position: absolute; top: .6rem; left: .6rem;
+    padding: .2rem .65rem; border-radius: 999px;
+    font-size: .75rem; font-weight: 700; letter-spacing: .03em;
+    background: rgba(17, 24, 39, .85); color: #fff; border: 1px solid rgba(255, 255, 255, .2);
+  }
+
+  .caso-cuerpo { display: flex; flex-direction: column; gap: .5rem; padding: 1rem 1.1rem 1.1rem; flex: 1; }
+  .caso-categoria { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #33ccff; }
+  .caso-titulo { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 1.35; color: #fff; }
+  .caso-desc {
+    margin: 0; font-size: .875rem; line-height: 1.55; color: #9ca3af;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .caso-pie {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: auto; padding-top: .75rem; border-top: 1px solid rgba(255, 255, 255, .08);
+    font-size: .8rem; color: #6b7280;
+  }
+  .caso-ver { color: #a78bfa; font-weight: 600; }
+  .caso-card:hover .caso-ver { color: #33ccff; }
+</style>

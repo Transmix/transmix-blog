@@ -1,0 +1,284 @@
+---
+// Slider de la página de inicio: historial, marcas, fallas y manuales.
+interface Props {
+  totalCasos: number;
+  marcas: { nombre: string; total: number }[];
+  totalCategorias: number;
+}
+const { totalCasos, marcas, totalCategorias } = Astro.props;
+
+const otrasMarcas = ['Dodge', 'Chrysler', 'BMW', 'Mercedes-Benz', 'Toyota', 'Infiniti', 'Hummer', 'Seat'];
+
+const codigos = [
+  { c: 'P0731', d: 'Relación 1ra incorrecta' },
+  { c: 'P0733', d: 'Relación 3ra incorrecta' },
+  { c: 'P0744', d: 'Embrague TCC intermitente' },
+  { c: 'P0841', d: 'Sensor de presión' },
+  { c: 'P1740', d: 'Solenoide SLCT / TCC' },
+  { c: 'P177C00', d: 'Sensor posición marchas' },
+  { c: '00262', d: 'Válvula N90' },
+  { c: '00292', d: 'Presión hidráulica baja' },
+  { c: '18223', d: 'Válvula N215' },
+  { c: '18228', d: 'Válvula N216' },
+  { c: 'C1099', d: 'Motor bomba dirección' },
+  { c: 'P0720', d: 'Sensor velocidad salida' },
+];
+
+const familias = [
+  { grupo: 'DSG / S tronic', tipo: 'Doble embrague', codigos: ['02E', '0AM', '0B5'] },
+  { grupo: 'Aisin', tipo: 'Convencional', codigos: ['09G', 'AF33', 'TF-81'] },
+  { grupo: 'GM Hydra-Matic', tipo: 'Convencional', codigos: ['6L80E', '6L50', '6T31', '4L65E'] },
+  { grupo: 'Nissan / Jatco', tipo: 'CVT', codigos: ['JF015', 'JF011', 'JF414'] },
+  { grupo: 'Mazda', tipo: 'Convencional', codigos: ['FW6A', 'FNR5'] },
+  { grupo: 'Ford / Chrysler', tipo: 'Convencional', codigos: ['CD4E', '42RLE'] },
+];
+---
+
+<section class="slider" aria-roledescription="carrusel" aria-label="Qué es Transmix">
+  <div class="pista" id="slider-pista">
+
+    <!-- 1. Historial -->
+    <article class="slide" aria-label="1 de 4">
+      <div class="slide-texto">
+        <span class="etiqueta">Historial Transmix</span>
+        <h2 class="slide-titulo">Casos reales de transmisiones automáticas</h2>
+        <p>Cada reparación del taller documentada: síntomas, códigos de falla, piezas dañadas y la solución aplicada, con fotos del desarmado.</p>
+        <div class="cifras">
+          <div><b>{totalCasos}</b><span>casos</span></div>
+          <div><b>{marcas.length}</b><span>marcas</span></div>
+          <div><b>{totalCategorias}</b><span>tipos de falla</span></div>
+        </div>
+        <a href="#casos" class="boton">Ver casos ↓</a>
+      </div>
+      <div class="slide-visual">
+        <svg viewBox="0 0 300 300" class="engrane" aria-hidden="true">
+          <defs>
+            <linearGradient id="hs-g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7c3aed" /><stop offset="1" stop-color="#2563eb" />
+            </linearGradient>
+          </defs>
+          <g class="gira">
+            <circle cx="150" cy="150" r="118" fill="none" stroke="url(#hs-g)" stroke-width="26" stroke-dasharray="14 10" />
+            <circle cx="150" cy="150" r="88" fill="#111827" stroke="#7c3aed" stroke-width="3" />
+            {[0, 120, 240].map((a) => (
+              <circle cx={150 + 48 * Math.cos((a * Math.PI) / 180)} cy={150 + 48 * Math.sin((a * Math.PI) / 180)} r="22" fill="#262046" stroke="#a78bfa" stroke-width="3" />
+            ))}
+          </g>
+          <circle cx="150" cy="150" r="18" fill="#33ccff" />
+        </svg>
+      </div>
+    </article>
+
+    <!-- 2. Marcas -->
+    <article class="slide" aria-label="2 de 4">
+      <div class="slide-texto">
+        <span class="etiqueta">Marcas</span>
+        <h2 class="slide-titulo">Experiencia en las marcas que llegan al taller</h2>
+        <p>Vehículos europeos, americanos y asiáticos. Filtra la lista de casos por marca para encontrar fallas de tu mismo modelo.</p>
+        <a href="#casos" class="boton">Filtrar por marca ↓</a>
+      </div>
+      <div class="slide-visual">
+        <div class="marcas-grid">
+          {marcas.map((m) => (
+            <a href={`#casos`} data-filtrar={m.nombre} class="marca-tile">
+              <strong>{m.nombre}</strong>
+              <span>{m.total} {m.total === 1 ? 'caso' : 'casos'}</span>
+            </a>
+          ))}
+          {otrasMarcas.filter((o) => !marcas.some((m) => m.nombre === o)).slice(0, Math.max(0, 12 - marcas.length)).map((o) => (
+            <div class="marca-tile tenue"><strong>{o}</strong><span>en el taller</span></div>
+          ))}
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. Fallas -->
+    <article class="slide" aria-label="3 de 4">
+      <div class="slide-texto">
+        <span class="etiqueta">Recopilación de fallas</span>
+        <h2 class="slide-titulo">Códigos de falla con su diagnóstico real</h2>
+        <p>Códigos OBD-II y VAG explicados con lo que se encontró al revisar y desarmar: patinados, golpes, pérdida de presión, solenoides y mecatrónicas.</p>
+      </div>
+      <div class="slide-visual">
+        <div class="escaner">
+          <div class="escaner-barra"><span></span><span></span><span></span><em>DTC · Transmisión</em></div>
+          <div class="codigos">
+            {codigos.map((x) => (
+              <div class="codigo"><b>{x.c}</b><small>{x.d}</small></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4. Manuales -->
+    <article class="slide" aria-label="4 de 4">
+      <div class="slide-texto">
+        <span class="etiqueta">Manuales e información técnica</span>
+        <h2 class="slide-titulo">Transmisiones automáticas, CVT y doble embrague</h2>
+        <p>Información técnica, diagramas eléctricos y despieces por familia de transmisión para diagnosticar y reparar con certeza.</p>
+      </div>
+      <div class="slide-visual">
+        <div class="familias">
+          {familias.map((f) => (
+            <div class="familia">
+              <div class="familia-cab"><strong>{f.grupo}</strong><small>{f.tipo}</small></div>
+              <div class="familia-cods">{f.codigos.map((c) => <span>{c}</span>)}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <button class="flecha izq" type="button" data-dir="-1" aria-label="Anterior">‹</button>
+  <button class="flecha der" type="button" data-dir="1" aria-label="Siguiente">›</button>
+  <div class="puntos" id="slider-puntos">
+    {[0, 1, 2, 3].map((i) => <button type="button" data-ir={i} aria-label={`Ir a la diapositiva ${i + 1}`}></button>)}
+  </div>
+</section>
+
+<script>
+  const slider = document.querySelector('.slider') as HTMLElement;
+  const pista = document.getElementById('slider-pista') as HTMLElement;
+  const puntos = [...document.querySelectorAll<HTMLButtonElement>('#slider-puntos button')];
+  const total = puntos.length;
+  let actual = 0;
+  let timer: number | undefined;
+
+  const ir = (i: number) => {
+    actual = (i + total) % total;
+    pista.style.transform = `translateX(-${actual * 100}%)`;
+    puntos.forEach((p, k) => p.classList.toggle('activo', k === actual));
+  };
+  const iniciar = () => { detener(); timer = window.setInterval(() => ir(actual + 1), 7000); };
+  const detener = () => { if (timer) window.clearInterval(timer); };
+
+  slider.querySelectorAll<HTMLButtonElement>('[data-dir]').forEach((b) =>
+    b.addEventListener('click', () => { ir(actual + Number(b.dataset.dir)); iniciar(); })
+  );
+  puntos.forEach((p) => p.addEventListener('click', () => { ir(Number(p.dataset.ir)); iniciar(); }));
+  slider.addEventListener('mouseenter', detener);
+  slider.addEventListener('mouseleave', iniciar);
+
+  // Deslizar con el dedo
+  let x0: number | null = null;
+  slider.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; detener(); }, { passive: true });
+  slider.addEventListener('touchend', (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) ir(actual + (dx < 0 ? 1 : -1));
+    x0 = null; iniciar();
+  });
+
+  ir(0);
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) iniciar();
+</script>
+
+<style>
+  .slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, .1);
+    background:
+      radial-gradient(circle at 85% 20%, rgba(51, 204, 255, .14), transparent 45%),
+      linear-gradient(135deg, rgba(124, 58, 237, .32), rgba(37, 99, 235, .16) 60%, rgba(26, 26, 26, .25));
+    margin-bottom: 2.5rem;
+  }
+  .pista { display: flex; transition: transform .6s cubic-bezier(.4, 0, .2, 1); }
+  .slide {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 2.75rem 4.5rem 3.5rem;
+    min-height: 420px;
+  }
+  .slide-texto p { color: #d1d5db; font-size: 1.05rem; line-height: 1.7; margin: 0 0 1.25rem; max-width: 32rem; }
+  .etiqueta {
+    display: inline-block; padding: .3rem .85rem; border-radius: 999px; font-size: .8rem; font-weight: 600;
+    background: rgba(51, 204, 255, .12); color: #7dd3fc; border: 1px solid rgba(51, 204, 255, .35);
+  }
+  .slide-titulo {
+    font-size: clamp(1.6rem, 3vw, 2.4rem) !important; color: #fff !important;
+    font-weight: 800; line-height: 1.15; margin: .9rem 0 .9rem; padding: 0 !important;
+  }
+  .cifras { display: flex; gap: 2rem; margin-bottom: 1.5rem; }
+  .cifras div { display: flex; flex-direction: column; }
+  .cifras b { font-size: 2.1rem; line-height: 1; color: #33ccff; }
+  .cifras span { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: #9ca3af; margin-top: .3rem; }
+  .boton {
+    display: inline-block; padding: .7rem 1.4rem; border-radius: .75rem; font-weight: 600;
+    background: #7c3aed; color: #fff; transition: background .2s;
+  }
+  .boton:hover { background: #6d28d9; }
+
+  .slide-visual { display: flex; justify-content: center; }
+  .engrane { width: 100%; max-width: 300px; }
+  .gira { transform-origin: 150px 150px; animation: girar 24s linear infinite; }
+  @keyframes girar { to { transform: rotate(360deg); } }
+
+  .marcas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; width: 100%; }
+  .marca-tile {
+    display: flex; flex-direction: column; gap: .15rem; padding: .85rem 1rem; border-radius: .85rem;
+    background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); transition: border-color .2s, background .2s;
+  }
+  a.marca-tile:hover { border-color: #33ccff; background: rgba(51, 204, 255, .12); }
+  .marca-tile strong { color: #fff; font-size: .98rem; }
+  .marca-tile span { color: #33ccff; font-size: .78rem; }
+  .marca-tile.tenue { opacity: .55; }
+  .marca-tile.tenue span { color: #9ca3af; }
+
+  .escaner { width: 100%; border-radius: 1rem; background: #0b1020; border: 1px solid rgba(124, 58, 237, .5); overflow: hidden; }
+  .escaner-barra { display: flex; align-items: center; gap: .4rem; padding: .6rem .9rem; background: rgba(124, 58, 237, .25); }
+  .escaner-barra span { width: .65rem; height: .65rem; border-radius: 50%; background: #ef4444; }
+  .escaner-barra span:nth-child(2) { background: #f59e0b; }
+  .escaner-barra span:nth-child(3) { background: #22c55e; }
+  .escaner-barra em { margin-left: auto; font-style: normal; font-size: .8rem; color: #c4b5fd; font-family: ui-monospace, monospace; }
+  .codigos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; padding: .9rem; }
+  .codigo { padding: .5rem .65rem; border-radius: .5rem; background: rgba(255, 255, 255, .04); border-left: 3px solid #33ccff; }
+  .codigo:nth-child(3n + 2) { border-left-color: #a78bfa; }
+  .codigo:nth-child(3n) { border-left-color: #f59e0b; }
+  .codigo b { display: block; font-family: ui-monospace, monospace; color: #fff; font-size: .95rem; }
+  .codigo small { color: #9ca3af; font-size: .72rem; line-height: 1.3; }
+
+  .familias { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; width: 100%; }
+  .familia { padding: .85rem 1rem; border-radius: .85rem; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); }
+  .familia-cab { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; margin-bottom: .55rem; }
+  .familia-cab strong { color: #fff; font-size: .95rem; }
+  .familia-cab small { color: #33ccff; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; }
+  .familia-cods { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .familia-cods span {
+    font-family: ui-monospace, monospace; font-size: .8rem; font-weight: 700; padding: .2rem .55rem; border-radius: .4rem;
+    background: rgba(124, 58, 237, .2); border: 1px solid rgba(124, 58, 237, .5); color: #c4b5fd;
+  }
+
+  .flecha {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 2.6rem; height: 2.6rem; border-radius: 50%; font-size: 1.6rem; line-height: 1;
+    background: rgba(17, 24, 39, .7); color: #fff; border: 1px solid rgba(255, 255, 255, .2); cursor: pointer;
+  }
+  .flecha:hover { background: #7c3aed; }
+  .flecha.izq { left: 1rem; }
+  .flecha.der { right: 1rem; }
+  .puntos { position: absolute; bottom: 1.1rem; left: 50%; transform: translateX(-50%); display: flex; gap: .5rem; }
+  .puntos button { width: .6rem; height: .6rem; border-radius: 999px; background: rgba(255, 255, 255, .3); border: 0; cursor: pointer; transition: width .3s, background .3s; }
+  .puntos button.activo { width: 1.8rem; background: #33ccff; }
+
+  @media (max-width: 900px) {
+    .slide { grid-template-columns: 1fr; padding: 2rem 1.25rem 3.5rem; min-height: 0; }
+    .slide-visual { order: 2; }
+    .engrane { max-width: 180px; }
+    .codigos { grid-template-columns: repeat(2, 1fr); }
+    .flecha { display: none; }
+  }
+  @media (max-width: 520px) {
+    .marcas-grid { grid-template-columns: repeat(2, 1fr); }
+    .familias { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pista, .gira { transition: none; animation: none; }
+  }
+</style>

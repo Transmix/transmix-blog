@@ -1,19 +1,107 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import InfoCard from '../components/InfoCard.astro';
+import HomeSlider from '../components/HomeSlider.astro';
+import CasoCard from '../components/CasoCard.astro';
 import { getCollection } from 'astro:content';
+import { detectarMarca } from '../lib/marcas';
 
-const posts = await getCollection('blog');
+const posts = (await getCollection('blog'))
+  .map((post) => ({ post, marca: detectarMarca(`${post.data.title} ${post.data.description}`) }))
+  .sort((a, b) => b.post.data.pubDate.getTime() - a.post.data.pubDate.getTime());
+
+// Marcas con casos, de la que más tiene a la que menos
+const conteo = new Map<string, number>();
+posts.forEach(({ marca }) => conteo.set(marca, (conteo.get(marca) ?? 0) + 1));
+const marcas = [...conteo.entries()]
+  .filter(([nombre]) => nombre !== 'Otras')
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  .map(([nombre, total]) => ({ nombre, total }));
+const hayOtras = conteo.has('Otras');
+
+const totalCategorias = new Set(posts.map(({ post }) => post.data.category.trim().toLowerCase())).size;
 ---
 
 <Layout title="Transmix Historial Transmision">
-  {posts.map(post => (
-    <InfoCard
-      title={post.data.title}
-      description={post.data.description}
-      image={post.data.image}
-      slug={post.slug}
-      pubDate={post.data.pubDate}
-    />
-  ))}
+  <div class="max-w-7xl mx-auto">
+    <HomeSlider totalCasos={posts.length} marcas={marcas} totalCategorias={totalCategorias} />
+
+    <section id="casos" class="scroll-mt-6">
+      <div class="encabezado">
+        <h2 class="titulo-casos">Historial de casos</h2>
+        <span class="contador" id="contador">{posts.length} casos</span>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar por marca">
+        <button type="button" class="filtro activo" data-marca="todas">Todas <span>{posts.length}</span></button>
+        {marcas.map((m) => (
+          <button type="button" class="filtro" data-marca={m.nombre}>{m.nombre} <span>{m.total}</span></button>
+        ))}
+        {hayOtras && (
+          <button type="button" class="filtro" data-marca="Otras">Otras <span>{conteo.get('Otras')}</span></button>
+        )}
+      </div>
+
+      <div class="grid-casos">
+        {posts.map(({ post, marca }) => (
+          <CasoCard
+            title={post.data.title}
+            description={post.data.description}
+            image={post.data.image}
+            slug={post.slug}
+            pubDate={post.data.pubDate}
+            category={post.data.category}
+            marca={marca}
+          />
+        ))}
+      </div>
+    </section>
+  </div>
 </Layout>
+
+<script>
+  const botones = [...document.querySelectorAll<HTMLButtonElement>('.filtro')];
+  const tarjetas = [...document.querySelectorAll<HTMLElement>('.caso-card')];
+  const contador = document.getElementById('contador')!;
+
+  const filtrar = (marca: string) => {
+    let visibles = 0;
+    tarjetas.forEach((t) => {
+      const ver = marca === 'todas' || t.dataset.marca === marca;
+      t.hidden = !ver;
+      if (ver) visibles++;
+    });
+    botones.forEach((b) => b.classList.toggle('activo', b.dataset.marca === marca));
+    contador.textContent = `${visibles} ${visibles === 1 ? 'caso' : 'casos'}`;
+  };
+
+  botones.forEach((b) => b.addEventListener('click', () => filtrar(b.dataset.marca!)));
+
+  // Las marcas del slider también filtran la lista
+  document.querySelectorAll<HTMLElement>('[data-filtrar]').forEach((el) =>
+    el.addEventListener('click', () => filtrar(el.dataset.filtrar!))
+  );
+</script>
+
+<style>
+  .encabezado { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+  .titulo-casos { margin: 0; padding: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; }
+  .contador { color: #9ca3af; font-size: .95rem; }
+
+  .filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
+  .filtro {
+    padding: .45rem 1rem; border-radius: 999px; font-size: .88rem; font-weight: 600; cursor: pointer;
+    background: rgba(255, 255, 255, .06); color: #e5e7eb; border: 1px solid rgba(255, 255, 255, .14);
+    transition: background .2s, border-color .2s;
+  }
+  .filtro span { margin-left: .3rem; color: #9ca3af; font-weight: 500; }
+  .filtro:hover { border-color: rgba(51, 204, 255, .6); }
+  .filtro.activo { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+  .filtro.activo span { color: #ddd6fe; }
+
+  .grid-casos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+</style>

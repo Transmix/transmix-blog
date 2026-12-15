@@ -33,12 +33,28 @@ const { selector = '.content img' } = Astro.props;
 
   const MIN = 0.5, MAX = 8;
   let escala = 1, x = 0, y = 0;
+  let baseW = 0, baseH = 0; // tamaño "ajustado a pantalla"
   const punteros = new Map();
   let arrastre = null, pellizco = null;
 
+  // El zoom cambia el tamaño real (width/height) en vez de usar scale():
+  // así el navegador vuelve a dibujar el SVG en cada nivel y se ve nítido.
   const aplicar = () => {
-    img.style.transform = `translate(${x}px, ${y}px) scale(${escala})`;
+    img.style.width = `${baseW * escala}px`;
+    img.style.height = `${baseH * escala}px`;
+    img.style.transform = `translate(${x}px, ${y}px)`;
     nivel.textContent = `${Math.round(escala * 100)}%`;
+  };
+
+  const calcularBase = () => {
+    const r = lienzo.getBoundingClientRect();
+    const nw = img.naturalWidth || 900;
+    const nh = img.naturalHeight || 600;
+    const maxW = r.width * 0.96;
+    const maxH = r.height * 0.96;
+    const k = Math.min(maxW / nw, maxH / nh);
+    baseW = nw * k;
+    baseH = nh * k;
   };
 
   // Zoom manteniendo fijo el punto (cx, cy) relativo al centro del lienzo
@@ -59,13 +75,18 @@ const { selector = '.content img' } = Astro.props;
   const ajustar = () => { escala = 1; x = 0; y = 0; aplicar(); };
 
   const abrir = (origen) => {
-    img.src = origen.currentSrc || origen.src;
-    img.alt = origen.alt || '';
-    titulo.textContent = origen.alt || '';
-    ajustar();
     visor.hidden = false;
     document.body.style.overflow = 'hidden';
+    titulo.textContent = origen.alt || '';
+    img.alt = origen.alt || '';
+    img.onload = () => { calcularBase(); ajustar(); };
+    img.src = origen.currentSrc || origen.src;
+    if (img.complete && img.naturalWidth) { calcularBase(); ajustar(); }
   };
+
+  window.addEventListener('resize', () => {
+    if (!visor.hidden) { calcularBase(); aplicar(); }
+  });
   const cerrar = () => {
     visor.hidden = true;
     document.body.style.overflow = '';
@@ -184,11 +205,10 @@ const { selector = '.content img' } = Astro.props;
   }
   .iz-lienzo.arrastrando { cursor: grabbing; }
   .iz-lienzo img {
-    max-width: 94vw; max-height: calc(100vh - 8rem);
-    width: auto; height: auto; object-fit: contain;
+    flex-shrink: 0;
+    max-width: none; max-height: none;
+    object-fit: contain;
     background: #fff; border-radius: .5rem;
-    transform-origin: center center;
-    will-change: transform;
     box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
   }
   .iz-ayuda { text-align: center; color: #6b7280; font-size: .8rem; padding: .5rem; margin: 0; }
